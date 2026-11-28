@@ -43,7 +43,7 @@ for (const slug of slugs) {
 bumpDeployVersion(path.join(REPO_ROOT, 'deploy-version.txt'), 'melissa-tech.ru');
 
 const git = simpleGit(REPO_ROOT);
-const paths = [...slugs, 'deploy-version.txt', 'site-studio'];
+const paths = [...slugs, 'deploy-version.txt', 'deploy/timeweb/BUILD_STAMP', 'site-studio'];
 await git.add(paths);
 const msg =
   process.env.COMMIT_MSG ||

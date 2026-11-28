@@ -112,6 +112,10 @@ export function syncDraftToProd(slug) {
   const dest = prodDir(slug);
   if (!fs.existsSync(src)) throw new Error('Черновик не найден');
   fs.mkdirSync(dest, { recursive: true });
+  for (const extra of ['photoHouse', 'services']) {
+    const destExtra = path.join(dest, extra);
+    if (fs.existsSync(destExtra)) fs.rmSync(destExtra, { recursive: true, force: true });
+  }
   fs.cpSync(src, dest, {
     recursive: true,
     filter: (p) => {
