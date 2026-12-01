@@ -1,6 +1,6 @@
 (function () {
   var ALBUMS = [
-    { id: 'horses', href: 'konnye-progulki.html', title: 'Конные прогулки', kicker: 'Лошади', lead: 'Прайс и маршруты', preview: '../photoHouse/Конные прогулки/01.jpg?v=shale-v-boru-photos-20261201' },
+    { id: 'horses', href: 'konnye-progulki.html', title: 'Конные прогулки', kicker: 'Лошади', lead: 'Цены и маршруты', preview: '../photoHouse/Конные прогулки/01.jpg?v=shale-v-boru-photos-20261201' },
     { id: 'grounds', href: 'domiki-i-territoriya.html', title: 'Домики', kicker: 'Территория', lead: 'Шале и двор', preview: '../photoHouse/Домики и территория вокруг/01.jpg?v=shale-v-boru-photos-20261201' },
   ];
   function escapeHtml(s) {

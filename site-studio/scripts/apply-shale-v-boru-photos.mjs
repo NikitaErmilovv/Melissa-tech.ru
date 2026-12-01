@@ -13,8 +13,29 @@ const altBase = 'Шале в бору';
 const phoneTel = '+79136001730';
 const phoneDisp = '+7 (913) 600-17-30';
 
-const ACCENT = '#3e5249';
-const ACCENT_RGB = '62,82,73';
+const ACCENT = '#6b9585';
+const ACCENT_RGB = '107,149,133';
+const ACCENT_HOVER = '#7da896';
+const ACCENT_DEEP = '#557a6b';
+const ACCENT_SVG = '%236b9585';
+
+function horsePriceInner(compact) {
+  const notesCls = compact ? 'shale-price-notes shale-price-notes--compact' : 'shale-price-notes';
+  return `    <p class="shale-horse-price-lead">Конная прогулка — отдых в сосновом бору и знакомство с лошадьми для гостей «Шале в бору».</p>
+    <dl class="shale-price-table">
+      <div class="shale-price-row"><dt>Прогулка, 1 гость</dt><dd>3&nbsp;500&nbsp;₽&nbsp;/&nbsp;час</dd></div>
+      <div class="shale-price-row"><dt>Прогулка, 2 гостя</dt><dd>4&nbsp;500&nbsp;₽&nbsp;/&nbsp;час</dd></div>
+      <div class="shale-price-row"><dt>Прогулка, 3 гостя</dt><dd>5&nbsp;500&nbsp;₽&nbsp;/&nbsp;час</dd></div>
+      <div class="shale-price-row"><dt>Фотограф на прогулке</dt><dd>2&nbsp;000&nbsp;₽</dd></div>
+      <div class="shale-price-row"><dt>Лошадь для фотосессии</dt><dd>3&nbsp;000&nbsp;₽&nbsp;/&nbsp;час</dd></div>
+      <div class="shale-price-row"><dt>Фотограф (фотосессия)</dt><dd>4&nbsp;000&nbsp;₽&nbsp;/&nbsp;час</dd></div>
+    </dl>
+    <ul class="${notesCls}">
+      <li>Только по предварительной записи и предоплате.</li>
+      <li>Только шаговая прогулка: ведёте лошадь сами, рядом инструктор.</li>
+      <li>Допустимый вес гостя — до 80&nbsp;кг.</li>
+    </ul>`;
+}
 
 const assetsRoot = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -187,12 +208,7 @@ ${extraHtml}
 const priceSection = `
 <section class="section section--shale-price">
   <div class="shale-price-wrap">
-    <img class="shale-price-img" src="../photoHouse/${F.horses}/prais.png${v}" alt="Прайс — конные прогулки, Шале в бору" loading="lazy" decoding="async" width="540" height="960">
-    <ul class="shale-price-notes">
-      <li>Только по предварительной записи и предоплате.</li>
-      <li>Только шаговая прогулка, ведёте лошадь сами, с вами инструктор.</li>
-      <li>Допустимый вес гостя — до 80&nbsp;кг.</li>
-    </ul>
+${horsePriceInner(false)}
   </div>
 </section>`;
 
@@ -227,7 +243,7 @@ fs.writeFileSync(
   path.join(dir, 'album-more.js'),
   `(function () {
   var ALBUMS = [
-    { id: 'horses', href: 'konnye-progulki.html', title: 'Конные прогулки', kicker: 'Лошади', lead: 'Прайс и маршруты', preview: '../photoHouse/${F.horses}/01.jpg${v}' },
+    { id: 'horses', href: 'konnye-progulki.html', title: 'Конные прогулки', kicker: 'Лошади', lead: 'Цены и маршруты', preview: '../photoHouse/${F.horses}/01.jpg${v}' },
     { id: 'grounds', href: 'domiki-i-territoriya.html', title: 'Домики', kicker: 'Территория', lead: 'Шале и двор', preview: '../photoHouse/${F.grounds}/01.jpg${v}' },
   ];
   function escapeHtml(s) {
@@ -267,12 +283,7 @@ fs.writeFileSync(
 
 const priceBlockHtml = `
         <div class="shale-price-inline">
-          <img src="photoHouse/${F.horses}/prais.png${v}" alt="Прайс на конные прогулки" loading="lazy" decoding="async" width="320" height="568">
-          <ul class="shale-price-notes shale-price-notes--compact">
-            <li>Запись и предоплата обязательны.</li>
-            <li>Шаг, лошадь ведёте сами, рядом инструктор.</li>
-            <li>До 80&nbsp;кг.</li>
-          </ul>
+${horsePriceInner(true)}
         </div>`;
 
 const carouselJson = (items) => JSON.stringify(items.map((it) => ({ image: it.image, alt: it.alt })));
@@ -319,7 +330,7 @@ index = index.replace(
 );
 index = index.replace(
   /<p class="intro">[^<]*<\/p>/,
-  '<p class="intro">Конные прогулки с прайсом и домики в бору — «Шале в бору».</p>',
+  '<p class="intro">Конные прогулки с ценами и домики в бору — «Шале в бору».</p>',
 );
 index = index.replace(
   /<div class="album-list">[\s\S]*?<\/div>\s*<\/section>\s*<section class="section" id="reviews">/,
@@ -328,31 +339,37 @@ index = index.replace(
 fs.writeFileSync(path.join(dir, 'index.html'), index, 'utf8');
 
 const shaleExtras = `
-/* Шале в бору — price card layout */
-.shale-price-inline{margin-top:20px;display:grid;gap:14px;max-width:360px}
-.shale-price-inline img{width:100%;height:auto;border-radius:8px;border:1px solid rgba(${ACCENT_RGB},.35)}
+/* Шале в бору — конные прогулки, прайс текстом */
+.shale-price-inline{margin-top:20px;display:grid;gap:14px;max-width:420px}
+.shale-price-wrap{max-width:560px;margin:0 auto;display:grid;gap:18px}
+.shale-horse-price-lead{margin:0;font-size:14px;line-height:1.5;opacity:.9}
+.shale-price-table{margin:0;padding:0;display:grid;gap:0;border:1px solid rgba(${ACCENT_RGB},.34);border-radius:8px;overflow:hidden;background:rgba(${ACCENT_RGB},.06)}
+.shale-price-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 14px;font-size:13px;line-height:1.35;border-bottom:1px solid rgba(${ACCENT_RGB},.2)}
+.shale-price-row:last-child{border-bottom:0}
+.shale-price-row dt{margin:0;font-weight:400;opacity:.88}
+.shale-price-row dd{margin:0;color:var(--accent);font-weight:600;white-space:nowrap}
 .shale-price-notes{margin:0;padding-left:1.1em;font-size:13px;line-height:1.5;opacity:.88}
 .shale-price-notes--compact{font-size:12px}
-.shale-price-wrap{max-width:560px;margin:0 auto;display:grid;gap:18px}
-.shale-price-img{width:100%;height:auto;border-radius:10px}
-@media (min-width:900px){
-  .shale-price-wrap{grid-template-columns:minmax(260px,1fr) 1fr;align-items:start}
-}
 `;
 
 let css = fs.readFileSync(path.join(dir, 'styles.css'), 'utf8');
+css = css.replaceAll('251,237,163', ACCENT_RGB);
+css = css.replaceAll('%23fbeda3', ACCENT_SVG);
+css = css.replaceAll('62,82,73', ACCENT_RGB);
 css = css.replace(
   /:root\{[\s\S]*?--accent-rgb:[^;]+;[\s\S]*?\}/,
   `:root{
   --accent:${ACCENT};
   --accent-soft:rgba(${ACCENT_RGB},.42);
-  --accent-hover:#4d6359;
-  --accent-deep:#2f3f38;
+  --accent-hover:${ACCENT_HOVER};
+  --accent-deep:${ACCENT_DEEP};
   --accent-ink:#f5f7f6;
   --accent-rgb:${ACCENT_RGB};
 }`,
 );
-if (!css.includes('.shale-price-inline')) {
+if (/\/\* Шале в бору —/.test(css)) {
+  css = css.replace(/\n\/\* Шале в бору —[\s\S]*$/, `\n${shaleExtras}`);
+} else if (!css.includes('.shale-price-table')) {
   css += `\n${shaleExtras}`;
 }
 fs.writeFileSync(path.join(dir, 'styles.css'), css, 'utf8');
@@ -372,7 +389,7 @@ servicesHtml = servicesHtml.replace(
 servicesHtml = servicesHtml.replace(
   /<div class="service-list">[\s\S]*?<\/div>/,
   `<div class="service-list">
-    <a class="service-row" href="services/konnye-progulki.html" id="album-01"><div class="idx">01</div><div><h3>Конные прогулки для наших гостей</h3><div class="service-desc"><p class="service-lead">Прайс и фото с лошадьми.</p></div></div><div class="cost">3 + прайс</div></a>
+    <a class="service-row" href="services/konnye-progulki.html" id="album-01"><div class="idx">01</div><div><h3>Конные прогулки для наших гостей</h3><div class="service-desc"><p class="service-lead">Цены и фото с лошадьми.</p></div></div><div class="cost">от 3500 ₽</div></a>
     <a class="service-row" href="services/domiki-i-territoriya.html" id="album-02"><div class="idx">02</div><div><h3>Домики и территория вокруг</h3><div class="service-desc"><p class="service-lead">Шале и двор.</p></div></div><div class="cost">6 фото</div></a>
   </div>`,
 );

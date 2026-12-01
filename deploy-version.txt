@@ -1,3 +1,3 @@
 site=melissa-tech.ru
 deploy=git-push-timeweb-hook
-deploy-trigger=river-home-batch-15-studio-20261201T101517Z
+deploy-trigger=river-home-omsk-5-studio-20261201T111742Z
