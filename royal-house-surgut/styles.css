@@ -1806,3 +1806,11 @@ a.service-row:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
   line-height:1;white-space:nowrap;
 }
 .brand-stack--org-name .brand-stack__script{font-size:1em}
+
+/* royal-hero-overlay-20261201 — hero затемнение +5% */
+.hero--fantastika.hero--sdc .heroimg{opacity:.80}
+.hero--fantastika.hero--sdc .heroimg:before{background:linear-gradient(90deg,#0a0a0a 0%,rgba(10,10,10,.48) 38%,rgba(10,10,10,.14) 68%)}
+@media (max-width:900px){
+  .hero--fantastika.hero--sdc .heroimg{opacity:.40}
+  .hero--fantastika.hero--sdc .heroimg:before{background:linear-gradient(180deg,rgba(10,10,10,.78) 0%,rgba(10,10,10,.42) 42%,transparent 72%)}
+}
