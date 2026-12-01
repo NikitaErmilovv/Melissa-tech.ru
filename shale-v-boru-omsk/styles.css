@@ -10,12 +10,12 @@
 }
 
 :root{
-  --accent:#fbeda3;
-  --accent-soft:rgba(251,237,163,.42);
-  --accent-hover:#fff1bc;
-  --accent-deep:#d4c27a;
-  --accent-ink:#0a0a0a;
-  --accent-rgb:251,237,163;
+  --accent:#3e5249;
+  --accent-soft:rgba(62,82,73,.42);
+  --accent-hover:#4d6359;
+  --accent-deep:#2f3f38;
+  --accent-ink:#f5f7f6;
+  --accent-rgb:62,82,73;
 }
 
 *{box-sizing:border-box}
@@ -1806,3 +1806,15 @@ a.service-row:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
   line-height:1;white-space:nowrap;
 }
 .brand-stack--org-name .brand-stack__script{font-size:1em}
+
+
+/* Шале в бору — price card layout */
+.shale-price-inline{margin-top:20px;display:grid;gap:14px;max-width:360px}
+.shale-price-inline img{width:100%;height:auto;border-radius:8px;border:1px solid rgba(62,82,73,.35)}
+.shale-price-notes{margin:0;padding-left:1.1em;font-size:13px;line-height:1.5;opacity:.88}
+.shale-price-notes--compact{font-size:12px}
+.shale-price-wrap{max-width:560px;margin:0 auto;display:grid;gap:18px}
+.shale-price-img{width:100%;height:auto;border-radius:10px}
+@media (min-width:900px){
+  .shale-price-wrap{grid-template-columns:minmax(260px,1fr) 1fr;align-items:start}
+}
