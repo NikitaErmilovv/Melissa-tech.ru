@@ -3,4 +3,4 @@ brand=River home
 prod=https://melissa-tech.ru/river-home-terentievo/
 2gis=https://2gis.ru/krasnoyarsk/firm/70000001100637525
 deploy=git-push-timeweb-hook
-deploy-trigger=dream-house-omsk-studio-20261201T095752Z
+deploy-trigger=dream-house-omsk-studio-20261201T101515Z

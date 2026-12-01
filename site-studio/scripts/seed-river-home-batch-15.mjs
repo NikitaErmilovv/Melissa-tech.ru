@@ -81,7 +81,7 @@ const ORGS = [
       kino: 'DREAM HOUSE',
       navStack: 'DREAM HOUSE',
       displayPlain: 'Dream House',
-      eyebrowCity: 'Омск · СНТ Строитель',
+      eyebrowCity: 'Омск',
     },
     phone: '89131436423',
     addressLine: 'Омск, СНТ Строитель, 878 (Советский округ)',
