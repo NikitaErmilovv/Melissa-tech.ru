@@ -1,40 +1,80 @@
 {
-  "at": "2026-11-27T20:58:11.217Z",
+  "at": "2026-12-01T09:28:24.056Z",
   "sites": [
     {
-      "slug": "nashe-mesto-tyumen",
-      "port": 8110,
-      "url": "http://127.0.0.1:8110/"
+      "slug": "siyay-dusha-omsk",
+      "port": 8200,
+      "url": "http://127.0.0.1:8200/"
     },
     {
-      "slug": "molly-house-tyumen",
-      "port": 8111,
-      "url": "http://127.0.0.1:8111/"
+      "slug": "dream-house-omsk",
+      "port": 8201,
+      "url": "http://127.0.0.1:8201/"
     },
     {
-      "slug": "tishiny-hochu-tyumen",
-      "port": 8112,
-      "url": "http://127.0.0.1:8112/"
+      "slug": "domik-na-lugovoy-omsk",
+      "port": 8202,
+      "url": "http://127.0.0.1:8202/"
     },
     {
-      "slug": "abazhur-tyumen",
-      "port": 8113,
-      "url": "http://127.0.0.1:8113/"
+      "slug": "ns-house-omsk",
+      "port": 8203,
+      "url": "http://127.0.0.1:8203/"
     },
     {
-      "slug": "dom-uyuta-365-tyumen",
-      "port": 8114,
-      "url": "http://127.0.0.1:8114/"
+      "slug": "shale-v-boru-omsk",
+      "port": 8204,
+      "url": "http://127.0.0.1:8204/"
     },
     {
-      "slug": "dom-vyhodnogo-dnya",
-      "port": 8115,
-      "url": "http://127.0.0.1:8115/"
+      "slug": "belyy-dom-surgut",
+      "port": 8205,
+      "url": "http://127.0.0.1:8205/"
     },
     {
-      "slug": "sun-village-tyumen",
-      "port": 8116,
-      "url": "http://127.0.0.1:8116/"
+      "slug": "black-house86-surgut",
+      "port": 8206,
+      "url": "http://127.0.0.1:8206/"
+    },
+    {
+      "slug": "bort86-surgut",
+      "port": 8207,
+      "url": "http://127.0.0.1:8207/"
+    },
+    {
+      "slug": "gostevoy-dom-s-baney-surgut",
+      "port": 8208,
+      "url": "http://127.0.0.1:8208/"
+    },
+    {
+      "slug": "barnhaus-da-vmeste-nv",
+      "port": 8209,
+      "url": "http://127.0.0.1:8209/"
+    },
+    {
+      "slug": "kedrovyy-les-nv",
+      "port": 8210,
+      "url": "http://127.0.0.1:8210/"
+    },
+    {
+      "slug": "belaya-dacha-nv",
+      "port": 8211,
+      "url": "http://127.0.0.1:8211/"
+    },
+    {
+      "slug": "dream-house-nv",
+      "port": 8212,
+      "url": "http://127.0.0.1:8212/"
+    },
+    {
+      "slug": "domik-v-lesu-nv",
+      "port": 8213,
+      "url": "http://127.0.0.1:8213/"
+    },
+    {
+      "slug": "royal-house-surgut",
+      "port": 8214,
+      "url": "http://127.0.0.1:8214/"
     }
   ]
 }

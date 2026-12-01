@@ -25,6 +25,23 @@ DEFAULT_SLUGS = [
     "dom-vyhodnogo-dnya",
     "sun-village-tyumen",
 ]
+RIVER_HOME_BATCH_15 = [
+    "siyay-dusha-omsk",
+    "dream-house-omsk",
+    "domik-na-lugovoy-omsk",
+    "ns-house-omsk",
+    "shale-v-boru-omsk",
+    "belyy-dom-surgut",
+    "black-house86-surgut",
+    "bort86-surgut",
+    "gostevoy-dom-s-baney-surgut",
+    "barnhaus-da-vmeste-nv",
+    "kedrovyy-les-nv",
+    "belaya-dacha-nv",
+    "dream-house-nv",
+    "domik-v-lesu-nv",
+    "royal-house-surgut",
+]
 LIMIT = 12
 
 
@@ -44,10 +61,16 @@ def save_cfg(slug: str, cfg: dict) -> None:
     p.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def city_slug_from_gis(gis: str) -> str:
+    m = re.search(r"2gis\.ru/([a-z0-9_-]+)/", str(gis or ""))
+    return m.group(1) if m else "omsk"
+
+
 def firm_id_from(cfg: dict, slug: str) -> str:
     fid = str(cfg.get("contacts", {}).get("firmId") or "").strip()
+    gis = str(cfg.get("contacts", {}).get("gisFirm") or "")
     if not fid:
-        m = re.search(r"/firm/(\d+)", str(cfg.get("contacts", {}).get("gisFirm") or ""))
+        m = re.search(r"/(?:firm|branches)/(\d+)", gis)
         fid = m.group(1) if m else ""
     if not fid:
         raise RuntimeError(f"{slug}: no firmId in site.config.json")
@@ -55,16 +78,30 @@ def firm_id_from(cfg: dict, slug: str) -> str:
 
 
 def main() -> int:
-    slugs = sys.argv[1:] or DEFAULT_SLUGS
+    if len(sys.argv) > 1 and sys.argv[1] == "--batch-15":
+        slugs = RIVER_HOME_BATCH_15
+    else:
+        slugs = sys.argv[1:] or DEFAULT_SLUGS
     snapshot_at = date.today().isoformat()
     report = []
 
     for slug in slugs:
         cfg = load_cfg(slug)
         firm_id = firm_id_from(cfg, slug)
+        city_slug = city_slug_from_gis(cfg.get("contacts", {}).get("gisFirm"))
         prefix = slug_to_prefix(slug)
 
-        cat = fetch_branch_catalog(firm_id, city_slug="tyumen")
+        try:
+            cat = fetch_branch_catalog(firm_id, city_slug=city_slug)
+        except RuntimeError:
+            review_firm = str(cfg.get("reviews", {}).get("meta", {}).get("reviewBranchId") or "").strip()
+            if review_firm and review_firm != firm_id:
+                firm_id = review_firm
+                cat = fetch_branch_catalog(firm_id, city_slug=city_slug)
+            else:
+                report.append({"slug": slug, "error": f"catalog miss for {firm_id}"})
+                print(f"SKIP {slug}: catalog branch {firm_id} not found", file=sys.stderr)
+                continue
         rating = float(cat.get("rating") or cfg.get("stats", {}).get("rating") or 5)
         ratings_count = int(
             cat.get("review_count")

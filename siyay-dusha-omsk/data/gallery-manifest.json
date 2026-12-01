@@ -1,0 +1,23 @@
+{
+  "hero": "photoHouse/hero-cover.jpg?v=siyay-dusha-photos-20261201",
+  "Баня": [
+    "photoHouse/Баня/01.jpg",
+    "photoHouse/Баня/02.jpg",
+    "photoHouse/Баня/03.jpg",
+    "photoHouse/Баня/04.jpg",
+    "photoHouse/Баня/05.jpg",
+    "photoHouse/Баня/06.jpg"
+  ],
+  "Чан": [
+    "photoHouse/Чан/01.jpg",
+    "photoHouse/Чан/02.jpg",
+    "photoHouse/Чан/03.jpg",
+    "photoHouse/Чан/04.jpg"
+  ],
+  "Банкетный зал и комнаты": [
+    "photoHouse/Банкетный зал и комнаты/01.jpg",
+    "photoHouse/Банкетный зал и комнаты/02.jpg",
+    "photoHouse/Банкетный зал и комнаты/03.jpg",
+    "photoHouse/Банкетный зал и комнаты/04.jpg"
+  ]
+}
