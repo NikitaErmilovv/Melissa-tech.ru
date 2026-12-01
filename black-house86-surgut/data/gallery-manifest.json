@@ -1,38 +1,20 @@
 {
-  "hero": "photoHouse/hero-cover.jpg?v=black-house86-surgut-studio",
-  "dom": [
-    "photoHouse/Дом/01.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Дом/02.jpg?v=black-house86-surgut-studio"
+  "hero": "photoHouse/hero-cover.jpg?v=black-house-photos-20261201",
+  "Комнаты внутри дома": [
+    "photoHouse/Комнаты внутри дома/01.jpg",
+    "photoHouse/Комнаты внутри дома/02.jpg",
+    "photoHouse/Комнаты внутри дома/03.jpg",
+    "photoHouse/Комнаты внутри дома/04.jpg",
+    "photoHouse/Комнаты внутри дома/05.jpg",
+    "photoHouse/Комнаты внутри дома/06.jpg",
+    "photoHouse/Комнаты внутри дома/07.jpg",
+    "photoHouse/Комнаты внутри дома/08.jpg",
+    "photoHouse/Комнаты внутри дома/09.jpg",
+    "photoHouse/Комнаты внутри дома/10.jpg",
+    "photoHouse/Комнаты внутри дома/11.jpg"
   ],
-  "Комнаты - Внутри дома": [
-    "photoHouse/Комнаты - Внутри дома/01.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Комнаты - Внутри дома/02.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Комнаты - Внутри дома/03.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Комнаты - Внутри дома/04.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Комнаты - Внутри дома/05.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Комнаты - Внутри дома/06.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Комнаты - Внутри дома/07.jpg?v=black-house86-surgut-studio"
-  ],
-  "Санузел": [
-    "photoHouse/Санузел/01.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Санузел/02.jpg?v=black-house86-surgut-studio"
-  ],
-  "Прихожая": [
-    "photoHouse/Прихожая/01.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Прихожая/02.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Прихожая/03.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Прихожая/04.jpg?v=black-house86-surgut-studio"
-  ],
-  "Купель и сауна": [
-    "photoHouse/Купель и сауна/01.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Купель и сауна/02.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Купель и сауна/03.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Купель и сауна/04.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Купель и сауна/05.jpg?v=black-house86-surgut-studio"
-  ],
-  "Территория у дома": [
-    "photoHouse/Территория у дома/01.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Территория у дома/02.jpg?v=black-house86-surgut-studio",
-    "photoHouse/Территория у дома/03.jpg?v=black-house86-surgut-studio"
+  "Парная": [
+    "photoHouse/Парная/01.jpg",
+    "photoHouse/Парная/02.jpg"
   ]
 }
