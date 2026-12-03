@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-01",
+  "at": "2026-12-04",
   "sites": [
     {
-      "slug": "black-house86-surgut",
-      "firmId": "70000001102893247",
+      "slug": "medzhik-taym-barnaul",
+      "firmId": "70000001083772191",
       "fetched": 12,
-      "ratingsCount": 44,
-      "rating": 4.9
+      "ratingsCount": 39,
+      "rating": 4.8
     }
   ]
 }
