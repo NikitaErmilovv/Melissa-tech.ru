@@ -1,0 +1,22 @@
+{
+  "hero": "photoHouse/hero-cover.jpg?v=chernyy-brilliant-photos-20261207",
+  "Домики": [
+    "photoHouse/Домики/01.jpg",
+    "photoHouse/Домики/02.jpg",
+    "photoHouse/Домики/03.jpg",
+    "photoHouse/Домики/04.jpg"
+  ],
+  "Комнаты внутри домов": [
+    "photoHouse/Комнаты внутри домов/01.jpg",
+    "photoHouse/Комнаты внутри домов/02.jpg",
+    "photoHouse/Комнаты внутри домов/03.jpg",
+    "photoHouse/Комнаты внутри домов/04.png",
+    "photoHouse/Комнаты внутри домов/05.png",
+    "photoHouse/Комнаты внутри домов/06.png",
+    "photoHouse/Комнаты внутри домов/07.png"
+  ],
+  "Вокруг дома": [
+    "photoHouse/Вокруг дома/01.jpg",
+    "photoHouse/Вокруг дома/02.jpg"
+  ]
+}

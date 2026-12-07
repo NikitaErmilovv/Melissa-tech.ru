@@ -1,0 +1,20 @@
+{
+  "hero": "photoHouse/hero-cover.jpg?v=snegiri-photos-20261207",
+  "Территория вокруг дома": [
+    "photoHouse/Территория вокруг дома/01.jpg",
+    "photoHouse/Территория вокруг дома/02.jpg",
+    "photoHouse/Территория вокруг дома/03.jpg",
+    "photoHouse/Территория вокруг дома/04.jpg"
+  ],
+  "Комнаты внутри дома": [
+    "photoHouse/Комнаты внутри дома/01.jpg",
+    "photoHouse/Комнаты внутри дома/02.png",
+    "photoHouse/Комнаты внутри дома/03.jpg",
+    "photoHouse/Комнаты внутри дома/04.jpg",
+    "photoHouse/Комнаты внутри дома/05.jpg"
+  ],
+  "Баня": [
+    "photoHouse/Баня/01.jpg",
+    "photoHouse/Баня/02.jpg"
+  ]
+}

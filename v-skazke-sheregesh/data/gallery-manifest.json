@@ -1,0 +1,23 @@
+{
+  "hero": "photoHouse/hero-cover.jpg?v=v-skazke-photos-20261207",
+  "Дом": [
+    "photoHouse/Дом/01.jpg",
+    "photoHouse/Дом/02.jpg",
+    "photoHouse/Дом/03.jpg",
+    "photoHouse/Дом/04.jpg"
+  ],
+  "Баня": [
+    "photoHouse/Баня/01.jpg",
+    "photoHouse/Баня/02.jpg"
+  ],
+  "Комнаты внутри дома": [
+    "photoHouse/Комнаты внутри дома/01.jpg",
+    "photoHouse/Комнаты внутри дома/02.jpg",
+    "photoHouse/Комнаты внутри дома/03.jpg",
+    "photoHouse/Комнаты внутри дома/04.jpg"
+  ],
+  "Вокруг домиков": [
+    "photoHouse/Вокруг домиков/01.jpg",
+    "photoHouse/Вокруг домиков/02.jpg"
+  ]
+}
