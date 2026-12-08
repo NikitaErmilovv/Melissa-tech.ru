@@ -1,0 +1,16 @@
+{
+  "hero": "photoHouse/hero-cover.jpg?v=welcome-sheregesh-photos-20261208",
+  "Дом": [
+    "photoHouse/Дом/01.jpg",
+    "photoHouse/Дом/02.jpg",
+    "photoHouse/Дом/03.jpg"
+  ],
+  "Комнаты внутри дома": [
+    "photoHouse/Комнаты внутри дома/01.jpg",
+    "photoHouse/Комнаты внутри дома/02.jpg",
+    "photoHouse/Комнаты внутри дома/03.jpg",
+    "photoHouse/Комнаты внутри дома/04.jpg",
+    "photoHouse/Комнаты внутри дома/05.jpg",
+    "photoHouse/Комнаты внутри дома/06.jpg"
+  ]
+}

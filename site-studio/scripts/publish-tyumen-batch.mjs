@@ -42,6 +42,10 @@ for (const slug of slugs) {
 
 bumpDeployVersion(path.join(REPO_ROOT, 'deploy-version.txt'), 'melissa-tech.ru');
 
+const buildStampPath = path.join(REPO_ROOT, 'deploy', 'timeweb', 'BUILD_STAMP');
+const buildStamp = `force-rebuild-${slugs.join('-')}-${new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z')}`;
+fs.writeFileSync(buildStampPath, `${buildStamp}\n`, 'utf8');
+
 const git = simpleGit(REPO_ROOT);
 const paths = [...slugs, 'deploy-version.txt', 'deploy/timeweb/BUILD_STAMP', 'site-studio'];
 await git.add(paths);

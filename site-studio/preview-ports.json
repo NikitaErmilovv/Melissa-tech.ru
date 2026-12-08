@@ -1,80 +1,60 @@
 {
-  "at": "2026-12-01T09:28:24.056Z",
+  "at": "2026-12-08T03:02:13.558Z",
   "sites": [
     {
-      "slug": "siyay-dusha-omsk",
-      "port": 8200,
-      "url": "http://127.0.0.1:8200/"
+      "slug": "avanta-sheregesh",
+      "port": 8300,
+      "url": "http://127.0.0.1:8300/"
     },
     {
-      "slug": "dream-house-omsk",
-      "port": 8201,
-      "url": "http://127.0.0.1:8201/"
+      "slug": "ski-view-sheregesh",
+      "port": 8301,
+      "url": "http://127.0.0.1:8301/"
     },
     {
-      "slug": "domik-na-lugovoy-omsk",
-      "port": 8202,
-      "url": "http://127.0.0.1:8202/"
+      "slug": "lovigesh-sheregesh",
+      "port": 8302,
+      "url": "http://127.0.0.1:8302/"
     },
     {
-      "slug": "ns-house-omsk",
-      "port": 8203,
-      "url": "http://127.0.0.1:8203/"
+      "slug": "snezhnaya-sova-sheregesh",
+      "port": 8303,
+      "url": "http://127.0.0.1:8303/"
     },
     {
-      "slug": "shale-v-boru-omsk",
-      "port": 8204,
-      "url": "http://127.0.0.1:8204/"
+      "slug": "sherri-house-sheregesh",
+      "port": 8304,
+      "url": "http://127.0.0.1:8304/"
     },
     {
-      "slug": "belyy-dom-surgut",
-      "port": 8205,
-      "url": "http://127.0.0.1:8205/"
+      "slug": "welcome-sheregesh",
+      "port": 8305,
+      "url": "http://127.0.0.1:8305/"
     },
     {
-      "slug": "black-house86-surgut",
-      "port": 8206,
-      "url": "http://127.0.0.1:8206/"
+      "slug": "hay-gesh-sheregesh",
+      "port": 8306,
+      "url": "http://127.0.0.1:8306/"
     },
     {
-      "slug": "bort86-surgut",
-      "port": 8207,
-      "url": "http://127.0.0.1:8207/"
+      "slug": "to-samoe-mesto-sheregesh",
+      "port": 8307,
+      "url": "http://127.0.0.1:8307/"
     },
     {
-      "slug": "gostevoy-dom-s-baney-surgut",
-      "port": 8208,
-      "url": "http://127.0.0.1:8208/"
+      "slug": "snowhill-sheregesh",
+      "port": 8308,
+      "url": "http://127.0.0.1:8308/"
     },
     {
-      "slug": "barnhaus-da-vmeste-nv",
-      "port": 8209,
-      "url": "http://127.0.0.1:8209/"
+      "slug": "mita-family-house-tyumen",
+      "port": 8309,
+      "url": "http://127.0.0.1:8309/"
     },
     {
-      "slug": "kedrovyy-les-nv",
-      "port": 8210,
-      "url": "http://127.0.0.1:8210/"
-    },
-    {
-      "slug": "belaya-dacha-nv",
-      "port": 8211,
-      "url": "http://127.0.0.1:8211/"
-    },
-    {
-      "slug": "dream-house-nv",
-      "port": 8212,
-      "url": "http://127.0.0.1:8212/"
-    },
-    {
-      "slug": "domik-v-lesu-nv",
-      "port": 8213,
-      "url": "http://127.0.0.1:8213/"
-    },
-    {
-      "slug": "royal-house-surgut",
-      "port": 8214,
-      "url": "http://127.0.0.1:8214/"
+      "slug": "shum-eli-sheregesh",
+      "port": 8310,
+      "url": "http://127.0.0.1:8310/"
     }
   ]
 }

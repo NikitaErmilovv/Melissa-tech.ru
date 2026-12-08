@@ -1,12 +1,82 @@
 {
-  "at": "2026-12-04",
+  "at": "2026-12-08",
   "sites": [
     {
-      "slug": "medzhik-taym-barnaul",
-      "firmId": "70000001083772191",
+      "slug": "avanta-sheregesh",
+      "firmId": "70000001066713530",
       "fetched": 12,
-      "ratingsCount": 39,
+      "ratingsCount": 12,
+      "rating": 4.7
+    },
+    {
+      "slug": "ski-view-sheregesh",
+      "firmId": "70000001119649777",
+      "fetched": 2,
+      "ratingsCount": 2,
+      "rating": 5
+    },
+    {
+      "slug": "lovigesh-sheregesh",
+      "firmId": "70000001098630016",
+      "fetched": 12,
+      "ratingsCount": 20,
+      "rating": 5
+    },
+    {
+      "slug": "snezhnaya-sova-sheregesh",
+      "firmId": "70000001081903240",
+      "fetched": 12,
+      "ratingsCount": 35,
+      "rating": 5
+    },
+    {
+      "slug": "sherri-house-sheregesh",
+      "firmId": "70000001057484315",
+      "fetched": 12,
+      "ratingsCount": 16,
+      "rating": 5
+    },
+    {
+      "slug": "welcome-sheregesh",
+      "firmId": "70000001033500384",
+      "fetched": 12,
+      "ratingsCount": 28,
       "rating": 4.8
+    },
+    {
+      "slug": "hay-gesh-sheregesh",
+      "firmId": "70000001110716629",
+      "fetched": 5,
+      "ratingsCount": 5,
+      "rating": 5
+    },
+    {
+      "slug": "to-samoe-mesto-sheregesh",
+      "firmId": "70000001067937419",
+      "fetched": 12,
+      "ratingsCount": 22,
+      "rating": 5
+    },
+    {
+      "slug": "snowhill-sheregesh",
+      "firmId": "70000001079900056",
+      "fetched": 12,
+      "ratingsCount": 17,
+      "rating": 4.8
+    },
+    {
+      "slug": "mita-family-house-tyumen",
+      "firmId": "70000001090343466",
+      "fetched": 12,
+      "ratingsCount": 62,
+      "rating": 5
+    },
+    {
+      "slug": "shum-eli-sheregesh",
+      "firmId": "70000001109610603",
+      "fetched": 9,
+      "ratingsCount": 9,
+      "rating": 5
     }
   ]
 }

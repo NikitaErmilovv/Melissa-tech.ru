@@ -25,6 +25,19 @@ DEFAULT_SLUGS = [
     "dom-vyhodnogo-dnya",
     "sun-village-tyumen",
 ]
+NS_HOUSE_BATCH_11_SH = [
+    "avanta-sheregesh",
+    "ski-view-sheregesh",
+    "lovigesh-sheregesh",
+    "snezhnaya-sova-sheregesh",
+    "sherri-house-sheregesh",
+    "welcome-sheregesh",
+    "hay-gesh-sheregesh",
+    "to-samoe-mesto-sheregesh",
+    "snowhill-sheregesh",
+    "mita-family-house-tyumen",
+    "shum-eli-sheregesh",
+]
 RIVER_HOME_BATCH_15 = [
     "siyay-dusha-omsk",
     "dream-house-omsk",
@@ -80,6 +93,8 @@ def firm_id_from(cfg: dict, slug: str) -> str:
 def main() -> int:
     if len(sys.argv) > 1 and sys.argv[1] == "--batch-15":
         slugs = RIVER_HOME_BATCH_15
+    elif len(sys.argv) > 1 and sys.argv[1] == "--batch-11-ns-sh":
+        slugs = NS_HOUSE_BATCH_11_SH
     else:
         slugs = sys.argv[1:] or DEFAULT_SLUGS
     snapshot_at = date.today().isoformat()
