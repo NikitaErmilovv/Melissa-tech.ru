@@ -41,29 +41,6 @@
         "photoHouse/domiki/dom-s-bilyardom/18.jpg",
         "photoHouse/domiki/dom-s-bilyardom/19.jpg"
       ],
-      "inside": [
-        "photoHouse/domiki/dom-s-bilyardom/01.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/02.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/03.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/04.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/05.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/06.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/07.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/08.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/09.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/10.jpg"
-      ],
-      "outside": [
-        "photoHouse/domiki/dom-s-bilyardom/11.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/12.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/13.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/14.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/15.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/16.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/17.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/18.jpg",
-        "photoHouse/domiki/dom-s-bilyardom/19.jpg"
-      ],
       "hero": "photoHouse/domiki/dom-s-bilyardom/01.jpg"
     },
     {
@@ -91,19 +68,6 @@
         "photoHouse/domiki/dom-u-lesa/03.jpg",
         "photoHouse/domiki/dom-u-lesa/04.jpg",
         "photoHouse/domiki/dom-u-lesa/05.jpg",
-        "photoHouse/domiki/dom-u-lesa/06.jpg",
-        "photoHouse/domiki/dom-u-lesa/07.jpg",
-        "photoHouse/domiki/dom-u-lesa/08.jpg",
-        "photoHouse/domiki/dom-u-lesa/09.jpg"
-      ],
-      "inside": [
-        "photoHouse/domiki/dom-u-lesa/01.jpg",
-        "photoHouse/domiki/dom-u-lesa/02.jpg",
-        "photoHouse/domiki/dom-u-lesa/03.jpg",
-        "photoHouse/domiki/dom-u-lesa/04.jpg",
-        "photoHouse/domiki/dom-u-lesa/05.jpg"
-      ],
-      "outside": [
         "photoHouse/domiki/dom-u-lesa/06.jpg",
         "photoHouse/domiki/dom-u-lesa/07.jpg",
         "photoHouse/domiki/dom-u-lesa/08.jpg",
@@ -149,27 +113,6 @@
         "photoHouse/domiki/dom-u-ozera/16.jpg",
         "photoHouse/domiki/dom-u-ozera/17.jpg"
       ],
-      "inside": [
-        "photoHouse/domiki/dom-u-ozera/01.jpg",
-        "photoHouse/domiki/dom-u-ozera/02.jpg",
-        "photoHouse/domiki/dom-u-ozera/03.jpg",
-        "photoHouse/domiki/dom-u-ozera/04.jpg",
-        "photoHouse/domiki/dom-u-ozera/05.jpg",
-        "photoHouse/domiki/dom-u-ozera/06.jpg",
-        "photoHouse/domiki/dom-u-ozera/07.jpg",
-        "photoHouse/domiki/dom-u-ozera/08.jpg",
-        "photoHouse/domiki/dom-u-ozera/09.jpg"
-      ],
-      "outside": [
-        "photoHouse/domiki/dom-u-ozera/10.jpg",
-        "photoHouse/domiki/dom-u-ozera/11.jpg",
-        "photoHouse/domiki/dom-u-ozera/12.jpg",
-        "photoHouse/domiki/dom-u-ozera/13.jpg",
-        "photoHouse/domiki/dom-u-ozera/14.jpg",
-        "photoHouse/domiki/dom-u-ozera/15.jpg",
-        "photoHouse/domiki/dom-u-ozera/16.jpg",
-        "photoHouse/domiki/dom-u-ozera/17.jpg"
-      ],
       "hero": "photoHouse/domiki/dom-u-ozera/01.jpg"
     },
     {
@@ -198,22 +141,6 @@
         "photoHouse/domiki/dom-s-kupelyu/04.jpg",
         "photoHouse/domiki/dom-s-kupelyu/05.jpg",
         "photoHouse/domiki/dom-s-kupelyu/06.jpg",
-        "photoHouse/domiki/dom-s-kupelyu/07.jpg",
-        "photoHouse/domiki/dom-s-kupelyu/08.jpg",
-        "photoHouse/domiki/dom-s-kupelyu/09.jpg",
-        "photoHouse/domiki/dom-s-kupelyu/10.jpg",
-        "photoHouse/domiki/dom-s-kupelyu/11.jpg",
-        "photoHouse/domiki/dom-s-kupelyu/12.jpg"
-      ],
-      "inside": [
-        "photoHouse/domiki/dom-s-kupelyu/01.jpg",
-        "photoHouse/domiki/dom-s-kupelyu/02.jpg",
-        "photoHouse/domiki/dom-s-kupelyu/03.jpg",
-        "photoHouse/domiki/dom-s-kupelyu/04.jpg",
-        "photoHouse/domiki/dom-s-kupelyu/05.jpg",
-        "photoHouse/domiki/dom-s-kupelyu/06.jpg"
-      ],
-      "outside": [
         "photoHouse/domiki/dom-s-kupelyu/07.jpg",
         "photoHouse/domiki/dom-s-kupelyu/08.jpg",
         "photoHouse/domiki/dom-s-kupelyu/09.jpg",
@@ -257,23 +184,6 @@
         "photoHouse/domiki/dom-drakon/12.jpg",
         "photoHouse/domiki/dom-drakon/13.jpg"
       ],
-      "inside": [
-        "photoHouse/domiki/dom-drakon/01.jpg",
-        "photoHouse/domiki/dom-drakon/02.jpg",
-        "photoHouse/domiki/dom-drakon/03.jpg",
-        "photoHouse/domiki/dom-drakon/04.jpg",
-        "photoHouse/domiki/dom-drakon/05.jpg",
-        "photoHouse/domiki/dom-drakon/06.jpg",
-        "photoHouse/domiki/dom-drakon/07.jpg"
-      ],
-      "outside": [
-        "photoHouse/domiki/dom-drakon/08.jpg",
-        "photoHouse/domiki/dom-drakon/09.jpg",
-        "photoHouse/domiki/dom-drakon/10.jpg",
-        "photoHouse/domiki/dom-drakon/11.jpg",
-        "photoHouse/domiki/dom-drakon/12.jpg",
-        "photoHouse/domiki/dom-drakon/13.jpg"
-      ],
       "hero": "photoHouse/domiki/dom-drakon/01.jpg"
     }
   ],
@@ -306,18 +216,6 @@
       "photoHouse/domiki/banketnyy-zal/02.jpg",
       "photoHouse/domiki/banketnyy-zal/03.jpg",
       "photoHouse/domiki/banketnyy-zal/04.jpg",
-      "photoHouse/domiki/banketnyy-zal/05.jpg",
-      "photoHouse/domiki/banketnyy-zal/06.jpg",
-      "photoHouse/domiki/banketnyy-zal/07.jpg",
-      "photoHouse/domiki/banketnyy-zal/08.jpg"
-    ],
-    "inside": [
-      "photoHouse/domiki/banketnyy-zal/01.jpg",
-      "photoHouse/domiki/banketnyy-zal/02.jpg",
-      "photoHouse/domiki/banketnyy-zal/03.jpg",
-      "photoHouse/domiki/banketnyy-zal/04.jpg"
-    ],
-    "outside": [
       "photoHouse/domiki/banketnyy-zal/05.jpg",
       "photoHouse/domiki/banketnyy-zal/06.jpg",
       "photoHouse/domiki/banketnyy-zal/07.jpg",

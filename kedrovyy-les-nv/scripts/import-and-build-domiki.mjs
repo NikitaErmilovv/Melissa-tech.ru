@@ -190,7 +190,7 @@ function bookingBlock(house, { isMain = false, kicker = "04 /  Бронь" } = {
     : `id="booking-form" data-booking-house="${esc(house.slug)}" data-max-guests="${maxG}"`;
   const copyLead = isMain
     ? `<p>«Кедровый лес», Нижневартовск, пос. Кедровый. Выберите домик, даты и число гостей — заявку отправите в WhatsApp или Telegram на телефон ответственного за дом.</p>`
-    : `<p>${esc(house.title)} · ${esc(house.guests)}. Укажите даты — заявку отправите в WhatsApp или Telegram на номер ${esc(owner)}.</p>`;
+    : `<p>${esc(house.title)} · ${esc(house.guests)}. Укажите даты — заявку отправите в WhatsApp или Telegram (${esc(owner)}).</p>`;
   const rates = isMain
     ? `<div class="booking-rate">
           <span>Проживание</span>

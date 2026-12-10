@@ -1,1 +1,2 @@
 chernyy-brilliant-photos-20261210-content
+deploy-trigger=chernyy-brilliant-sheregesh-studio-20261210T150806Z
