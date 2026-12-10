@@ -250,6 +250,9 @@ body.page-sub .subpage-hero{padding-top:calc(82px + 98px)}
 .process .kicker{color:var(--accent);opacity:.85}
 .process h2{font-size:clamp(38px,5vw,70px);line-height:.95;letter-spacing:-.06em;margin:12px 0 0}
 .process h2 .accent{color:var(--accent-deep)}
+.process h2.faq-heading{margin:0}
+.process h2.faq-heading .title-kino-line,
+.process h2.faq-heading .brand-stack--section .brand-stack__base{color:var(--accent)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#c9c9c3;margin-top:55px}
 .step{background:#e8e8e2;padding:25px 22px 35px;min-height:190px}
 .step b{font-size:12px;color:#111}
@@ -1806,3 +1809,74 @@ a.service-row:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
   line-height:1;white-space:nowrap;
 }
 .brand-stack--org-name .brand-stack__script{font-size:1em}
+
+/* О нас + подстраница: та же сетка, что у .section (6vw), без второго отступа */
+.section--about-us .section-head{margin-bottom:40px}
+.about-points{
+  list-style:none;margin:0;padding:40px 0 0;
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;
+  border-top:1px solid rgba(255,255,255,.09);
+}
+.about-points-item{margin:0;padding:0}
+.about-points-label{
+  display:block;margin:0 0 10px;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#d4d4cc;
+}
+.about-points-item p{margin:0;max-width:460px;color:#9a9a94;font-size:14px;line-height:1.7}
+.intro--about-link{margin-top:28px;max-width:none}
+.intro--about-link a{color:rgba(251,237,163,.85);text-decoration:none;border-bottom:1px solid rgba(251,237,163,.22)}
+.intro--about-link a:hover{color:#fbf8e8}
+@media(max-width:900px){
+  .about-points{grid-template-columns:1fr;gap:28px;padding-top:32px}
+}
+.section--barnhaus .section-head{margin-bottom:40px}
+.barnhaus-details{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 48px;
+  padding-top:40px;border-top:1px solid rgba(255,255,255,.09);
+}
+.barnhaus-card{margin:0;padding:0;border:none;background:none;border-radius:0}
+.barnhaus-card--wide{grid-column:1 / -1}
+.barnhaus-card h3{margin:8px 0 0;font-size:clamp(22px,2.4vw,28px);font-family:'Kino 1909',Georgia,serif;font-weight:400;letter-spacing:.03em;color:#f3f0e4}
+.barnhaus-card .kicker{margin:0}
+.barnhaus-card p{margin:12px 0 0;max-width:520px;font-size:14px;line-height:1.7;color:#9a9a94}
+.barnhaus-list{margin:14px 0 0;padding:0 0 0 18px;color:#9a9a94;font-size:14px;line-height:1.7}
+.barnhaus-list li{margin:6px 0}
+.barnhaus-list--checks{list-style:none;padding-left:0}
+.barnhaus-list--checks li{padding-left:22px;position:relative}
+.barnhaus-list--checks li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:2px;background:rgba(251,237,163,.75)}
+.subpage-hero--service{background-size:cover;background-position:center;padding:6vw}
+@media(max-width:960px){
+  .barnhaus-details{grid-template-columns:1fr}
+  .barnhaus-card--wide{grid-column:auto}
+}
+.booking-details{margin-top:20px;border:1px solid rgba(251,237,163,.14);border-radius:12px;padding:0 16px;background:rgba(18,18,16,.65)}
+.booking-details summary{
+  cursor:pointer;list-style:none;padding:14px 0;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#d8d8d0;
+}
+.booking-details summary::-webkit-details-marker{display:none}
+.booking-details[open] summary{padding-bottom:8px;border-bottom:1px solid rgba(251,237,163,.1)}
+.booking-details-list{margin:12px 0 14px;padding-left:18px;color:#a8a8a0;font-size:14px;line-height:1.6}
+.booking-details-list li{margin:6px 0}
+.booking-details-lead{margin:10px 0 0;font-size:14px;line-height:1.6;color:#a8a8a0}
+.booking-details-lead:first-of-type{margin-top:14px}
+.booking-extra-note{margin:18px 0 0;font-size:14px;line-height:1.6;color:#9a9a94;max-width:460px}
+
+/* Hero: затемнение примерно на 5% слабее */
+.hero.hero--fantastika.hero--sdc .heroimg{opacity:1}
+.hero.hero--fantastika.hero--sdc .heroimg:before{
+  background:linear-gradient(90deg,#0a0a0a 0%,rgba(10,10,10,.17) 28%,transparent 52%);
+}
+.hero.hero--fantastika.hero--sdc:after{
+  background:linear-gradient(90deg,#0a0a0a 0%,rgba(10,10,10,.30) 34%,transparent 52%,rgba(10,10,10,.23) 100%);
+}
+@media (max-width:800px){
+  .hero.hero--fantastika.hero--sdc .heroimg:before{
+    background:linear-gradient(180deg, rgba(10,10,10,.53) 0%, rgba(10,10,10,.15) 34%, rgba(10,10,10,.09) 58%, rgba(10,10,10,.73) 100%);
+  }
+}
+@media (max-width:800px){
+  .hero--fantastika.hero--sdc .heroimg:before{
+    background:
+      linear-gradient(148deg, rgba(10,10,10,.53) 0%, rgba(10,10,10,.23) 16%, rgba(10,10,10,.03) 34%, transparent 48%),
+      linear-gradient(180deg, rgba(10,10,10,.45) 0%, rgba(10,10,10,.07) 26%, rgba(10,10,10,.27) 60%, rgba(10,10,10,.85) 100%);
+  }
+}

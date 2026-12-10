@@ -1,0 +1,169 @@
+{
+  "v": "chernyy-brilliant-photos-20261210",
+  "carousels": [
+    {
+      "album": {
+        "id": "gray",
+        "slug": "gray-house",
+        "srcDir": "GRAY HOUSE",
+        "title": "Серый барнхаус",
+        "kicker": "Gray House",
+        "lead": "Панорамные окна и вид на горы",
+        "carouselLead": "Дизайнерский барнхаус с панорамными окнами — вид на Зелёную, Мустаг и кедровый лес.",
+        "images": [
+          "photoHouse/gray-house/01.webp",
+          "photoHouse/gray-house/02.webp",
+          "photoHouse/gray-house/03.webp",
+          "photoHouse/gray-house/04.webp",
+          "photoHouse/gray-house/05.webp",
+          "photoHouse/gray-house/06.webp",
+          "photoHouse/gray-house/07.webp",
+          "photoHouse/gray-house/08.webp",
+          "photoHouse/gray-house/09.webp",
+          "photoHouse/gray-house/10.webp",
+          "photoHouse/gray-house/11.webp",
+          "photoHouse/gray-house/12.webp",
+          "photoHouse/gray-house/13.webp",
+          "photoHouse/gray-house/14.webp",
+          "photoHouse/gray-house/15.webp",
+          "photoHouse/gray-house/16.webp"
+        ]
+      },
+      "tilt": "right",
+      "items": [
+        {
+          "image": "photoHouse/gray-house/01.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Серый барнхаус — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/gray-house/02.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Серый барнхаус — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/gray-house/03.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Серый барнхаус — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/gray-house/04.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Серый барнхаус — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/gray-house/05.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Серый барнхаус — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/gray-house/06.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Серый барнхаус — Черный бриллиант"
+        }
+      ]
+    },
+    {
+      "album": {
+        "id": "brown",
+        "slug": "brown-house",
+        "srcDir": "BROWN HOUSE",
+        "title": "Коричневый барнхаус",
+        "kicker": "Brown House",
+        "lead": "Уют и терраса с мангалом",
+        "carouselLead": "Второй барнхаус комплекса — такая же продуманная планировка и терраса 15 м².",
+        "images": [
+          "photoHouse/brown-house/01.webp",
+          "photoHouse/brown-house/02.webp",
+          "photoHouse/brown-house/03.webp",
+          "photoHouse/brown-house/04.webp",
+          "photoHouse/brown-house/05.webp",
+          "photoHouse/brown-house/06.webp",
+          "photoHouse/brown-house/07.webp",
+          "photoHouse/brown-house/08.webp",
+          "photoHouse/brown-house/09.webp",
+          "photoHouse/brown-house/10.webp",
+          "photoHouse/brown-house/11.webp",
+          "photoHouse/brown-house/12.webp",
+          "photoHouse/brown-house/13.webp",
+          "photoHouse/brown-house/14.webp",
+          "photoHouse/brown-house/15.webp",
+          "photoHouse/brown-house/16.webp",
+          "photoHouse/brown-house/17.webp"
+        ]
+      },
+      "tilt": "left",
+      "items": [
+        {
+          "image": "photoHouse/brown-house/01.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Коричневый барнхаус — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/brown-house/02.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Коричневый барнхаус — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/brown-house/03.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Коричневый барнхаус — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/brown-house/04.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Коричневый барнхаус — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/brown-house/05.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Коричневый барнхаус — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/brown-house/06.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Коричневый барнхаус — Черный бриллиант"
+        }
+      ]
+    },
+    {
+      "album": {
+        "id": "territory",
+        "slug": "territoriya",
+        "srcDir": "Территория",
+        "title": "Территория",
+        "kicker": "Вокруг",
+        "lead": "Парковка и беседки",
+        "carouselLead": "Большая парковка, беседка с мангалом, чан и камин Горкун на террасе.",
+        "images": [
+          "photoHouse/territoriya/01.webp",
+          "photoHouse/territoriya/02.webp",
+          "photoHouse/territoriya/03.webp",
+          "photoHouse/territoriya/04.webp",
+          "photoHouse/territoriya/05.webp",
+          "photoHouse/territoriya/06.webp",
+          "photoHouse/territoriya/07.webp",
+          "photoHouse/territoriya/08.webp",
+          "photoHouse/territoriya/09.webp",
+          "photoHouse/territoriya/10.webp",
+          "photoHouse/territoriya/11.webp"
+        ]
+      },
+      "tilt": "right",
+      "items": [
+        {
+          "image": "photoHouse/territoriya/01.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Территория — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/territoriya/02.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Территория — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/territoriya/03.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Территория — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/territoriya/04.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Территория — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/territoriya/05.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Территория — Черный бриллиант"
+        },
+        {
+          "image": "photoHouse/territoriya/06.webp?chernyy-brilliant-photos-20261210",
+          "alt": "Территория — Черный бриллиант"
+        }
+      ]
+    }
+  ]
+}

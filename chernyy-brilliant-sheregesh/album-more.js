@@ -1,31 +1,31 @@
 (function () {
   var ALBUMS = [
   {
-    "id": "houses",
-    "href": "domiki.html",
-    "title": "Домики",
-    "kicker": "Снаружи",
-    "lead": "Фасады",
-    "folder": "Домики",
-    "preview": "../photoHouse/Домики/01.jpg?v=chernyy-brilliant-photos-20261207"
+    "id": "gray",
+    "href": "gray-house.html",
+    "title": "Серый барнхаус",
+    "kicker": "Gray House",
+    "lead": "Панорамные окна и вид на горы",
+    "folder": "gray-house",
+    "preview": "../photoHouse/gray-house/01.webp?chernyy-brilliant-photos-20261210"
   },
   {
-    "id": "rooms",
-    "href": "komnaty.html",
-    "title": "Комнаты",
-    "kicker": "Внутри",
-    "lead": "Интерьер",
-    "folder": "Комнаты внутри домов",
-    "preview": "../photoHouse/Комнаты внутри домов/01.jpg?v=chernyy-brilliant-photos-20261207"
+    "id": "brown",
+    "href": "brown-house.html",
+    "title": "Коричневый барнхаус",
+    "kicker": "Brown House",
+    "lead": "Уют и терраса с мангалом",
+    "folder": "brown-house",
+    "preview": "../photoHouse/brown-house/01.webp?chernyy-brilliant-photos-20261210"
   },
   {
-    "id": "around",
-    "href": "vokrug.html",
-    "title": "Вокруг",
-    "kicker": "Двор",
-    "lead": "Территория",
-    "folder": "Вокруг дома",
-    "preview": "../photoHouse/Вокруг дома/01.jpg?v=chernyy-brilliant-photos-20261207"
+    "id": "territory",
+    "href": "territoriya.html",
+    "title": "Территория",
+    "kicker": "Вокруг",
+    "lead": "Парковка и беседки",
+    "folder": "territoriya",
+    "preview": "../photoHouse/territoriya/01.webp?chernyy-brilliant-photos-20261210"
   }
 ];
   function escapeHtml(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }

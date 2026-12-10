@@ -106,48 +106,10 @@
     <div class="booking-copy">
       <div class="kicker">03 /  Бронь</div>
       <h2><span class="title-kino-line">Выбрать</span><span class="brand-stack brand-stack--section"><span class="brand-stack__base">Даты</span><span class="brand-stack__script">и гостей</span></span></h2>
-      <p>«Ski view», пгт Шерегеш. Укажите даты и гостей — заявку отправите в WhatsApp или Telegram.
-      <div class="booking-rates">
-        <div class="booking-rate">
-          <span>Сутки</span>
-          <b>По запросу</b>
-          <small>стоимость и число гостей — уточняйте по телефону</small>
-        </div>
-      </div>
+      <p>«Ski view», пгт Шерегеш. Выберите даты и число гостей — бронь оформляется онлайн через HomeReserve.</p>
+      <p class="booking-homereserve-fallback"><a href="https://homereserve.ru/xJIaRQEf7T" target="_blank" rel="noopener noreferrer">Открыть бронирование в отдельном окне →</a></p>
     </div>
-    <form class="booking-form" id="booking-form" data-max-guests="18">
-      <label class="span-2"><span>Имя</span>
-        <input name="name" type="text" autocomplete="name" required placeholder="Как к вам обращаться">
-      </label>
-      <label class="span-2"><span>Телефон</span>
-        <input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+7 (___) ___-__-__">
-      </label>
-      <label><span>Заезд</span>
-        <input name="arrive" type="date" required>
-      </label>
-      <label><span>Выезд</span>
-        <input name="depart" type="date" required>
-      </label>
-      <label class="span-2"><span>Гостей в доме</span>
-        <input name="guests" type="number" min="1" max="18" value="2" required>
-      </label>
-      <label class="span-2"><span>Комментарий</span>
-        <textarea name="comment" placeholder="Поздний заезд, дети — что важно учесть"></textarea>
-      </label>
-      <div class="span-2 booking-actions">
-        <button class="button" type="submit">ОТПРАВИТЬ ЗАЯВКУ</button>
-        <a class="button dark" href="tel:">ПОЗВОНИТЬ</a>
-      </div>
-      <div class="span-2 booking-send" id="booking-send" hidden>
-        <p class="booking-send-label">Куда отправить</p>
-        <div class="booking-send-links">
-          <a class="button" id="booking-send-wa" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-          <a class="button dark" id="booking-send-tg" href="#" target="_blank" rel="noopener noreferrer">Telegram</a>
-        </div>
-        <p class="booking-send-note">Сообщение уйдёт на 2ГИС — номер из 2ГИС.</p>
-      </div>
-      <p class="booking-error span-2" id="booking-error" role="status"></p>
-    </form>
+    <div class="booking-homereserve" id="hr-widget" aria-label="Модуль бронирования HomeReserve"></div>
   </div>
 </section>
 
@@ -179,7 +141,7 @@
         <div class="address-map-details">
           <div class="address-map-detail">
             <p class="address-map-muted">пгт Шерегеш</p>
-            <p class="address-map-muted-sm">Телефон в 2ГИС не указан · напишите через заявку или мессенджер после связи</p>
+            <p class="address-map-muted-sm">Телефон в 2ГИС не указан · бронь — через форму на сайте</p>
           </div>
           <div class="address-map-detail">
             <span class="address-map-detail-label">Телефон</span>
@@ -214,6 +176,10 @@
 <script src="reviews-carousel.js?v=4"></script>
 <script src="vendor/gsap.min.js"></script>
 <script src="depth-carousel.js?v=3"></script>
-<script src="booking.js?v=river-home-booking-20261124"></script>
+<script type="module">
+  await import("https://homereserve.ru/widget.js");
+  const hr = window.STUDIO_HOMERESERVE || { token: "xJIaRQEf7T" };
+  window.homereserve.initWidgetSearch({ token: hr.token });
+</script>
 </body>
 </html>

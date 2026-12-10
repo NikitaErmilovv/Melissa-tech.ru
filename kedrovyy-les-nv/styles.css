@@ -432,7 +432,88 @@ body.page-sub .subpage-hero{padding-top:calc(82px + 98px)}
   position:relative;z-index:5;clear:both;
   isolation:isolate;
 }
-.section--album-gallery{padding-bottom:48px}
+.section--album-gallery{padding-bottom:28px}
+.album-gallery-block{padding-top:24px}
+.album-gallery-title{
+  font-family:'Kino 1909',Georgia,serif;
+  font-size:clamp(28px,4.2vw,44px);
+  font-weight:400;
+  letter-spacing:.04em;
+  color:#f5f5f2;
+  margin:0 6vw 14px;
+  line-height:1.05;
+}
+.subpage-hero--house{
+  position:relative;min-height:min(85vh,820px);padding:0;display:flex;align-items:flex-end;overflow:hidden;
+  background:#0a0a0a;
+}
+.subpage-hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.subpage-hero--house-scrim{
+  position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.35) 0%,rgba(10,10,10,.88) 72%);
+}
+.subpage-hero--house-inner{position:relative;z-index:1;padding:140px 6vw 56px;max-width:920px}
+.subpage-hero--house .house-meta{display:flex;flex-wrap:wrap;gap:20px 32px;margin-top:22px}
+.house-meta-item{display:flex;flex-direction:column;gap:6px}
+.house-meta-item span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8a8a84}
+.house-meta-item b{font-family:'Kino 1909',Georgia,serif;font-size:clamp(22px,3vw,32px);font-weight:400;color:#fff}
+.house-meta-item small{font-size:13px;color:#9a9a94}
+.house-hero-actions{margin-top:26px}
+.house-card-price{margin:16px 0 8px;display:flex;flex-direction:column;gap:4px}
+.house-card-price b{font-family:'Kino 1909',Georgia,serif;font-size:26px;color:var(--accent);font-weight:400}
+.house-card-price span{font-size:15px;color:#e8e8e2}
+.house-card-price small{font-size:13px;color:#8a8a84}
+.house-card-phone{font-size:14px;color:#9a9a94;margin:0 0 8px}
+.house-card-phone a{color:var(--accent)}
+.section--events .events-gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:920px;margin:0 6vw}
+.section--events .events-shot img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid rgba(255,255,255,.08)}
+.season-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 6vw;max-width:920px}
+.season-card{padding:22px 24px;border:1px solid rgba(251,237,163,.12);border-radius:14px;background:rgba(255,255,255,.02)}
+.season-card h3{font-family:'Kino 1909',Georgia,serif;font-size:22px;font-weight:400;color:var(--accent);margin:0 0 10px}
+.season-card p{margin:0;color:#9a9a94;line-height:1.65;font-size:15px}
+.section--complex{padding-top:48px;padding-bottom:52px}
+.complex-layout{margin:0 6vw;display:grid;gap:36px 48px}
+.complex-intro{max-width:720px}
+.complex-intro-eyebrow{margin:10px 0 0;font-size:15px;line-height:1.5;color:#a8a8a0}
+.complex-intro-title{margin:12px 0 0}
+.complex-intro-title .title-kino-line{font-size:clamp(36px,5vw,56px)}
+.complex-lead{margin:20px 0 0;font-size:18px;line-height:1.75;color:#d4d4cc;max-width:640px}
+.complex-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+.complex-panel{
+  margin:0;padding:22px 24px 24px;border-radius:16px;
+  background:linear-gradient(145deg,rgba(32,32,28,.92),rgba(22,22,19,.88));
+  border:1px solid rgba(251,237,163,.12);
+}
+.complex-panel h3{margin:10px 0 0;font-family:'Kino 1909',Georgia,serif;font-weight:400;font-size:22px;letter-spacing:.04em;color:#f5f3ea}
+.complex-panel p{margin:12px 0 0;font-size:15px;line-height:1.65;color:#a8a8a0}
+.complex-panel-num{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(251,237,163,.55)}
+.complex-panel--wide{grid-column:1 / -1}
+.complex-panel--accent{
+  border-color:rgba(251,237,163,.32);
+  background:linear-gradient(135deg,rgba(48,44,32,.95),rgba(28,26,20,.9));
+}
+.complex-panel--accent h3{color:#fbf8e8}
+.complex-panel--accent p{color:#c8c4b4;font-size:16px}
+@media (max-width:720px){
+  .complex-panels{grid-template-columns:1fr}
+  .complex-panel--wide{grid-column:auto}
+}
+.booking-form select{
+  min-height:54px;padding:14px 16px;border-radius:12px;border:1px solid rgba(251,237,163,.22);
+  background:#141412;color:#eee;font-size:16px;width:100%;box-sizing:border-box;appearance:none;
+  background-image:linear-gradient(45deg,transparent 50%,rgba(251,237,163,.55) 50%),linear-gradient(135deg,rgba(251,237,163,.55) 50%,transparent 50%);
+  background-position:calc(100% - 22px) calc(50% - 3px),calc(100% - 16px) calc(50% - 3px);
+  background-size:6px 6px,6px 6px;background-repeat:no-repeat;
+}
+.booking-form select:hover{border-color:rgba(251,237,163,.4)}
+.booking-form select:focus{outline:none;border-color:rgba(251,237,163,.65);box-shadow:0 0 0 1px rgba(251,237,163,.2)}
+.album-gallery-block .gallery{margin-top:0}
+#domiki .album-list{gap:88px}
+#domiki .album-copy .album-title{margin-bottom:10px}
+@media (max-width:720px){
+  .section--events .events-gallery,.season-grid{grid-template-columns:1fr}
+  .subpage-hero--house-inner{padding-top:120px}
+  #domiki .album-list{gap:64px}
+}
 .album-more{margin:0;padding:0;border:0}
 .album-more-head{margin-bottom:28px}
 .section--album-crosslinks .album-more-heading{

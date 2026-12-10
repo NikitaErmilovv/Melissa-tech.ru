@@ -1,22 +1,54 @@
 {
-  "hero": "photoHouse/hero-cover.jpg?v=chernyy-brilliant-photos-20261207",
-  "Домики": [
-    "photoHouse/Домики/01.jpg",
-    "photoHouse/Домики/02.jpg",
-    "photoHouse/Домики/03.jpg",
-    "photoHouse/Домики/04.jpg"
+  "v": "chernyy-brilliant-photos-20261210",
+  "hero": "photoHouse/hero-cover.webp",
+  "gray-house": [
+    "photoHouse/gray-house/01.webp",
+    "photoHouse/gray-house/02.webp",
+    "photoHouse/gray-house/03.webp",
+    "photoHouse/gray-house/04.webp",
+    "photoHouse/gray-house/05.webp",
+    "photoHouse/gray-house/06.webp",
+    "photoHouse/gray-house/07.webp",
+    "photoHouse/gray-house/08.webp",
+    "photoHouse/gray-house/09.webp",
+    "photoHouse/gray-house/10.webp",
+    "photoHouse/gray-house/11.webp",
+    "photoHouse/gray-house/12.webp",
+    "photoHouse/gray-house/13.webp",
+    "photoHouse/gray-house/14.webp",
+    "photoHouse/gray-house/15.webp",
+    "photoHouse/gray-house/16.webp"
   ],
-  "Комнаты внутри домов": [
-    "photoHouse/Комнаты внутри домов/01.jpg",
-    "photoHouse/Комнаты внутри домов/02.jpg",
-    "photoHouse/Комнаты внутри домов/03.jpg",
-    "photoHouse/Комнаты внутри домов/04.png",
-    "photoHouse/Комнаты внутри домов/05.png",
-    "photoHouse/Комнаты внутри домов/06.png",
-    "photoHouse/Комнаты внутри домов/07.png"
+  "brown-house": [
+    "photoHouse/brown-house/01.webp",
+    "photoHouse/brown-house/02.webp",
+    "photoHouse/brown-house/03.webp",
+    "photoHouse/brown-house/04.webp",
+    "photoHouse/brown-house/05.webp",
+    "photoHouse/brown-house/06.webp",
+    "photoHouse/brown-house/07.webp",
+    "photoHouse/brown-house/08.webp",
+    "photoHouse/brown-house/09.webp",
+    "photoHouse/brown-house/10.webp",
+    "photoHouse/brown-house/11.webp",
+    "photoHouse/brown-house/12.webp",
+    "photoHouse/brown-house/13.webp",
+    "photoHouse/brown-house/14.webp",
+    "photoHouse/brown-house/15.webp",
+    "photoHouse/brown-house/16.webp",
+    "photoHouse/brown-house/17.webp"
   ],
-  "Вокруг дома": [
-    "photoHouse/Вокруг дома/01.jpg",
-    "photoHouse/Вокруг дома/02.jpg"
+  "territoriya": [
+    "photoHouse/territoriya/01.webp",
+    "photoHouse/territoriya/02.webp",
+    "photoHouse/territoriya/03.webp",
+    "photoHouse/territoriya/04.webp",
+    "photoHouse/territoriya/05.webp",
+    "photoHouse/territoriya/06.webp",
+    "photoHouse/territoriya/07.webp",
+    "photoHouse/territoriya/08.webp",
+    "photoHouse/territoriya/09.webp",
+    "photoHouse/territoriya/10.webp",
+    "photoHouse/territoriya/11.webp"
   ]
 }

@@ -1688,6 +1688,15 @@ a.service-row:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 .booking-send-links{display:flex;flex-wrap:wrap;gap:12px}
 .booking-send-note{margin:0;max-width:520px;color:#9a9a94;font-size:13px;line-height:1.55}
 .booking-error{min-height:1.3em;margin:0;color:#e7b4b4;font-size:14px}
+.booking-homereserve{
+  min-width:0;width:100%;min-height:280px;
+  border-radius:16px;overflow:hidden;
+  background:#f6f6f6;border:1px solid rgba(251,237,163,.12);
+  box-shadow:0 24px 48px rgba(0,0,0,.28);
+}
+.booking-homereserve-fallback{margin:20px 0 0;font-size:14px;line-height:1.55}
+.booking-homereserve-fallback a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(251,237,163,.35)}
+.booking-homereserve-fallback a:hover{border-bottom-color:var(--accent)}
 @media(max-width:900px){
   .booking-grid,.booking-form,.booking-rates{grid-template-columns:1fr}
   .booking-copy .booking-rates{max-width:none;margin-top:22px}
