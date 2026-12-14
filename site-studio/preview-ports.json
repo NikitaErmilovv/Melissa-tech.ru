@@ -1,60 +1,10 @@
 {
-  "at": "2026-12-08T03:02:13.558Z",
+  "at": "2026-12-10T13:29:50.235Z",
   "sites": [
     {
-      "slug": "avanta-sheregesh",
-      "port": 8300,
-      "url": "http://127.0.0.1:8300/"
-    },
-    {
-      "slug": "ski-view-sheregesh",
-      "port": 8301,
-      "url": "http://127.0.0.1:8301/"
-    },
-    {
-      "slug": "lovigesh-sheregesh",
-      "port": 8302,
-      "url": "http://127.0.0.1:8302/"
-    },
-    {
-      "slug": "snezhnaya-sova-sheregesh",
-      "port": 8303,
-      "url": "http://127.0.0.1:8303/"
-    },
-    {
-      "slug": "sherri-house-sheregesh",
-      "port": 8304,
-      "url": "http://127.0.0.1:8304/"
-    },
-    {
-      "slug": "welcome-sheregesh",
-      "port": 8305,
-      "url": "http://127.0.0.1:8305/"
-    },
-    {
-      "slug": "hay-gesh-sheregesh",
-      "port": 8306,
-      "url": "http://127.0.0.1:8306/"
-    },
-    {
-      "slug": "to-samoe-mesto-sheregesh",
-      "port": 8307,
-      "url": "http://127.0.0.1:8307/"
-    },
-    {
-      "slug": "snowhill-sheregesh",
-      "port": 8308,
-      "url": "http://127.0.0.1:8308/"
-    },
-    {
-      "slug": "mita-family-house-tyumen",
-      "port": 8309,
-      "url": "http://127.0.0.1:8309/"
-    },
-    {
-      "slug": "shum-eli-sheregesh",
-      "port": 8310,
-      "url": "http://127.0.0.1:8310/"
+      "slug": "kedrovyy-les-nv",
+      "port": 8321,
+      "url": "http://127.0.0.1:8321/"
     }
   ]
 }

@@ -1,0 +1,10 @@
+﻿http://127.0.0.1:8160/  na-kedrovoy-sheregesh
+http://127.0.0.1:8161/  family-shale-krasnoyarsk
+http://127.0.0.1:8162/  yurty-shalo-krasnoyarsk
+http://127.0.0.1:8163/  garmoniya-barnaul
+http://127.0.0.1:8164/  belaya-vorona-barnaul
+http://127.0.0.1:8165/  dro-dom-krasnoyarsk
+http://127.0.0.1:8166/  zapasnoy-aerodrom-ekb
+http://127.0.0.1:8167/  hvoya-glemping-krasnoyarsk
+http://127.0.0.1:8168/  semeynyy-ochag-krasnoyarsk
+http://127.0.0.1:8169/  lipa-dom-otdyha-perm

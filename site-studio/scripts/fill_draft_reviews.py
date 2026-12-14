@@ -25,6 +25,18 @@ DEFAULT_SLUGS = [
     "dom-vyhodnogo-dnya",
     "sun-village-tyumen",
 ]
+NS_HOUSE_BATCH_11_REGIONS = [
+    "na-kedrovoy-sheregesh",
+    "family-shale-krasnoyarsk",
+    "yurty-shalo-krasnoyarsk",
+    "garmoniya-barnaul",
+    "belaya-vorona-barnaul",
+    "dro-dom-krasnoyarsk",
+    "zapasnoy-aerodrom-ekb",
+    "hvoya-glemping-krasnoyarsk",
+    "semeynyy-ochag-krasnoyarsk",
+    "lipa-dom-otdyha-perm",
+]
 NS_HOUSE_BATCH_11_SH = [
     "avanta-sheregesh",
     "ski-view-sheregesh",
@@ -93,6 +105,8 @@ def firm_id_from(cfg: dict, slug: str) -> str:
 def main() -> int:
     if len(sys.argv) > 1 and sys.argv[1] == "--batch-15":
         slugs = RIVER_HOME_BATCH_15
+    elif len(sys.argv) > 1 and sys.argv[1] == "--batch-11-ns-regions":
+        slugs = NS_HOUSE_BATCH_11_REGIONS
     elif len(sys.argv) > 1 and sys.argv[1] == "--batch-11-ns-sh":
         slugs = NS_HOUSE_BATCH_11_SH
     else:
