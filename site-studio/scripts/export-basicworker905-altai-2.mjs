@@ -22,6 +22,12 @@ const SITES = [
 ];
 
 const SKIP_DIRS = new Set(['node_modules', '.git', '__pycache__']);
+/** Leftover template albums (Podgornyj uses Дом 1–3 folders only). */
+const SKIP_PHOTO_PREFIXES = [
+  'photoHouse/Баня',
+  'photoHouse/Комнаты внутри дома',
+  'photoHouse/Территория у дома',
+];
 const SKIP_FILES = new Set(['site.config.json', 'deploy-version.txt', 'deploy-push.bat']);
 
 const GITIGNORE = `.env
@@ -42,9 +48,11 @@ const gitEnv = { ...process.env };
 gitEnv.GIT_SSH_COMMAND = `"${sshExe}" -i "${sshKey}" -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new`;
 
 function shouldSkip(relPath) {
-  const parts = relPath.split(/[/\\]/);
+  const norm = relPath.replace(/\\/g, '/');
+  const parts = norm.split('/');
   if (parts.some((p) => SKIP_DIRS.has(p))) return true;
   if (SKIP_FILES.has(parts[parts.length - 1])) return true;
+  if (SKIP_PHOTO_PREFIXES.some((p) => norm === p || norm.startsWith(`${p}/`))) return true;
   return false;
 }
 
