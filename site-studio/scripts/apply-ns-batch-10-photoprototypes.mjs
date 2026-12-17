@@ -458,8 +458,8 @@ ${albumMoreEntries.join(',\n')}
   console.log('OK', slug, dir.endsWith(slug) ? 'prod' : 'workspace', active.length, 'albums', total, 'files');
 }
 
-function applyProject({ source, slug }) {
-  const srcRoot = path.join(PHOTO_ROOT, source);
+export function applyProject({ source, slug, photoRoot = PHOTO_ROOT }) {
+  const srcRoot = path.join(photoRoot, source);
   if (!fs.existsSync(srcRoot)) throw new Error(`Нет папки: ${srcRoot}`);
   const roots = [];
   const p = prodDir(slug);
@@ -472,4 +472,24 @@ function applyProject({ source, slug }) {
   }
 }
 
-for (const p of PROJECTS) applyProject(p);
+const PROTO_11_ROOT = 'C:\\Users\\Никита\\Desktop\\прототипы11';
+const PROTO_11_MAP = {
+  'shale-1-rubtsovsk': 'Шале №1',
+  'pod-nebom-usadba': 'Под небом',
+};
+
+const args = process.argv.slice(2);
+if (args[0] === '--prototypes-11') {
+  const slugs = args.slice(1).length ? args.slice(1) : Object.keys(PROTO_11_MAP);
+  const stamp = '20261217';
+  for (const slug of slugs) {
+    const source = PROTO_11_MAP[slug];
+    if (!source) throw new Error(`unknown slug: ${slug}`);
+    applyProject({ source, slug, photoRoot: PROTO_11_ROOT });
+  }
+} else if (!args.length) {
+  for (const p of PROJECTS) applyProject(p);
+} else {
+  console.error('Usage: node apply-ns-batch-10-photoprototypes.mjs [--prototypes-11 [slug ...]]');
+  process.exit(1);
+}

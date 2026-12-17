@@ -1,23 +1,19 @@
 {
-  "hero": "photoHouse/hero-cover.jpg?v=pod-nebom-usadba-studio",
-  "Комнаты внутри дома": [
-    "photoHouse/Комнаты внутри дома/01.jpg?v=pod-nebom-usadba-studio",
-    "photoHouse/Комнаты внутри дома/02.jpg?v=pod-nebom-usadba-studio",
-    "photoHouse/Комнаты внутри дома/03.jpg?v=pod-nebom-usadba-studio",
-    "photoHouse/Комнаты внутри дома/04.png?v=pod-nebom-usadba-studio",
-    "photoHouse/Комнаты внутри дома/05.jpg?v=pod-nebom-usadba-studio",
-    "photoHouse/Комнаты внутри дома/06.jpg?v=pod-nebom-usadba-studio",
-    "photoHouse/Комнаты внутри дома/07.jpg?v=pod-nebom-usadba-studio"
+  "hero": "photoHouse/hero-cover.jpg?v=pod-nebom-usadba-photos-20261214",
+  "Дом": [
+    "photoHouse/Дом/01.jpg?v=pod-nebom-usadba-photos-20261214",
+    "photoHouse/Дом/02.jpg?v=pod-nebom-usadba-photos-20261214",
+    "photoHouse/Дом/03.jpg?v=pod-nebom-usadba-photos-20261214",
+    "photoHouse/Дом/04.jpg?v=pod-nebom-usadba-photos-20261214",
+    "photoHouse/Дом/05.jpg?v=pod-nebom-usadba-photos-20261214",
+    "photoHouse/Дом/06.jpg?v=pod-nebom-usadba-photos-20261214"
   ],
-  "Баня": [
-    "photoHouse/Баня/01.jpg?v=pod-nebom-usadba-studio",
-    "photoHouse/Баня/02.jpg?v=pod-nebom-usadba-studio",
-    "photoHouse/Баня/03.jpg?v=pod-nebom-usadba-studio",
-    "photoHouse/Баня/04.jpg?v=pod-nebom-usadba-studio"
-  ],
-  "Территория у дома": [
-    "photoHouse/Территория у дома/01.jpg?v=pod-nebom-usadba-studio",
-    "photoHouse/Территория у дома/02.jpg?v=pod-nebom-usadba-studio",
-    "photoHouse/Территория у дома/03.jpg?v=pod-nebom-usadba-studio"
+  "Территория вокруг дома": [
+    "photoHouse/Территория вокруг дома/01.jpg?v=pod-nebom-usadba-photos-20261214",
+    "photoHouse/Территория вокруг дома/02.jpg?v=pod-nebom-usadba-photos-20261214",
+    "photoHouse/Территория вокруг дома/03.jpg?v=pod-nebom-usadba-photos-20261214",
+    "photoHouse/Территория вокруг дома/04.jpg?v=pod-nebom-usadba-photos-20261214",
+    "photoHouse/Территория вокруг дома/05.jpg?v=pod-nebom-usadba-photos-20261214",
+    "photoHouse/Территория вокруг дома/06.jpg?v=pod-nebom-usadba-photos-20261214"
   ]
 }
