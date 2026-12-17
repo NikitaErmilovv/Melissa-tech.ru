@@ -1,8 +1,8 @@
 (function () {
   var ALBUMS = [
-    { id: 'rooms', href: 'komnaty.html', title: 'Комнаты', kicker: 'Внутри', lead: 'Интерьер', preview: '../photoHouse/Комнаты внутри дома/01.jpg?v=ns-house-photos-20261201' },
-    { id: 'banya', href: 'banya.html', title: 'Баня', kicker: 'Парная', lead: 'Сауна', preview: '../photoHouse/Баня/01.jpg?v=ns-house-photos-20261201' },
-    { id: 'territory', href: 'territoriya.html', title: 'Территория', kicker: 'Двор', lead: 'Участок', preview: '../photoHouse/Территория у дома/01.jpg?v=ns-house-photos-20261201' },
+    { id: 'a1', href: 'dom.html', title: 'Дом', kicker: 'Дом', lead: 'Дом', preview: '../photoHouse/Дом/01.jpg?v=kedrdom-photos-20261214' },
+    { id: 'a2', href: 'komnaty-vnutri.html', title: 'Комнаты', kicker: 'Комнаты', lead: 'Комнаты внутри', preview: '../photoHouse/Комнаты внутри/01.jpg?v=kedrdom-photos-20261214' },
+    { id: 'a3', href: 'territoriya-vokrug-doma.html', title: 'Территория', kicker: 'Территория', lead: 'Территория вокруг дома', preview: '../photoHouse/Территория вокруг дома/01.jpg?v=kedrdom-photos-20261214' }
   ];
   function escapeHtml(s) {
     return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

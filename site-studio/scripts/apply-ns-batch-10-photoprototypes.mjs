@@ -476,12 +476,25 @@ const PROTO_11_ROOT = 'C:\\Users\\Никита\\Desktop\\прототипы11';
 const PROTO_11_MAP = {
   'shale-1-rubtsovsk': 'Шале №1',
   'pod-nebom-usadba': 'Под небом',
+  'gostevoy-dom-berdsk': 'Гостевой дом с баней',
+  'novye-sosedi': 'Новые соседи',
+  'lesnoy-uyut': 'Лесной уют',
+  'kedrdom': 'КедрДом',
+  'katunskaya-usadba': 'Катунская',
 };
+/** Skip prototypes-only deploy for these slugs (no desktop pack). */
+const PROTO_11_SKIP = new Set([
+  'dzhem-cherri',
+  'lazurnaya-usadba',
+  'buharest-usadba',
+  'svezhiy-vozduh',
+]);
 
 const args = process.argv.slice(2);
 if (args[0] === '--prototypes-11') {
-  const slugs = args.slice(1).length ? args.slice(1) : Object.keys(PROTO_11_MAP);
-  const stamp = '20261217';
+  const slugs = args.slice(1).length
+    ? args.slice(1).filter((s) => !PROTO_11_SKIP.has(s))
+    : Object.keys(PROTO_11_MAP).filter((s) => !PROTO_11_SKIP.has(s));
   for (const slug of slugs) {
     const source = PROTO_11_MAP[slug];
     if (!source) throw new Error(`unknown slug: ${slug}`);

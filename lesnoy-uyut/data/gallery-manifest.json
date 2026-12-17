@@ -1,23 +1,29 @@
 {
-  "hero": "photoHouse/hero-cover.jpg?v=lesnoy-uyut-studio",
-  "Комнаты внутри дома": [
-    "photoHouse/Комнаты внутри дома/01.jpg?v=lesnoy-uyut-studio",
-    "photoHouse/Комнаты внутри дома/02.jpg?v=lesnoy-uyut-studio",
-    "photoHouse/Комнаты внутри дома/03.jpg?v=lesnoy-uyut-studio",
-    "photoHouse/Комнаты внутри дома/04.png?v=lesnoy-uyut-studio",
-    "photoHouse/Комнаты внутри дома/05.jpg?v=lesnoy-uyut-studio",
-    "photoHouse/Комнаты внутри дома/06.jpg?v=lesnoy-uyut-studio",
-    "photoHouse/Комнаты внутри дома/07.jpg?v=lesnoy-uyut-studio"
+  "hero": "photoHouse/hero-cover.jpg?v=lesnoy-uyut-photos-20261214",
+  "Домики": [
+    "photoHouse/Домики/01.jpg?v=lesnoy-uyut-photos-20261214",
+    "photoHouse/Домики/02.jpg?v=lesnoy-uyut-photos-20261214",
+    "photoHouse/Домики/03.jpg?v=lesnoy-uyut-photos-20261214",
+    "photoHouse/Домики/04.jpg?v=lesnoy-uyut-photos-20261214",
+    "photoHouse/Домики/05.jpg?v=lesnoy-uyut-photos-20261214",
+    "photoHouse/Домики/06.jpg?v=lesnoy-uyut-photos-20261214"
   ],
-  "Баня": [
-    "photoHouse/Баня/01.jpg?v=lesnoy-uyut-studio",
-    "photoHouse/Баня/02.jpg?v=lesnoy-uyut-studio",
-    "photoHouse/Баня/03.jpg?v=lesnoy-uyut-studio",
-    "photoHouse/Баня/04.jpg?v=lesnoy-uyut-studio"
+  "Комнаты внутри": [
+    "photoHouse/Комнаты внутри/01.jpg?v=lesnoy-uyut-photos-20261214",
+    "photoHouse/Комнаты внутри/02.jpg?v=lesnoy-uyut-photos-20261214",
+    "photoHouse/Комнаты внутри/03.jpg?v=lesnoy-uyut-photos-20261214"
   ],
-  "Территория у дома": [
-    "photoHouse/Территория у дома/01.jpg?v=lesnoy-uyut-studio",
-    "photoHouse/Территория у дома/02.jpg?v=lesnoy-uyut-studio",
-    "photoHouse/Территория у дома/03.jpg?v=lesnoy-uyut-studio"
+  "Баня для наших гостей": [
+    "photoHouse/Баня для наших гостей/01.jpg?v=lesnoy-uyut-photos-20261214",
+    "photoHouse/Баня для наших гостей/02.jpg?v=lesnoy-uyut-photos-20261214",
+    "photoHouse/Баня для наших гостей/03.jpg?v=lesnoy-uyut-photos-20261214",
+    "photoHouse/Баня для наших гостей/04.jpg?v=lesnoy-uyut-photos-20261214"
+  ],
+  "Территория вокруг дома": [
+    "photoHouse/Территория вокруг дома/01.jpg?v=lesnoy-uyut-photos-20261214",
+    "photoHouse/Территория вокруг дома/02.jpg?v=lesnoy-uyut-photos-20261214",
+    "photoHouse/Территория вокруг дома/03.jpg?v=lesnoy-uyut-photos-20261214",
+    "photoHouse/Территория вокруг дома/04.jpg?v=lesnoy-uyut-photos-20261214",
+    "photoHouse/Территория вокруг дома/05.jpg?v=lesnoy-uyut-photos-20261214"
   ]
 }
