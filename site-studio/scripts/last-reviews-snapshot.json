@@ -1,81 +1,81 @@
 {
-  "at": "2026-12-13",
+  "at": "2026-12-17",
   "sites": [
     {
-      "slug": "na-kedrovoy-sheregesh",
-      "firmId": "70000001059293796",
+      "slug": "shale-1-rubtsovsk",
+      "firmId": "70000001082649404",
       "fetched": 12,
-      "ratingsCount": 32,
+      "ratingsCount": 15,
       "rating": 5
     },
     {
-      "slug": "family-shale-krasnoyarsk",
-      "firmId": "70000001068257707",
+      "slug": "pod-nebom-usadba",
+      "firmId": "70000001089832706",
       "fetched": 12,
-      "ratingsCount": 98,
+      "ratingsCount": 13,
       "rating": 5
     },
     {
-      "slug": "yurty-shalo-krasnoyarsk",
-      "firmId": "70000001082623274",
+      "slug": "gostevoy-dom-berdsk",
+      "firmId": "70000001093346395",
       "fetched": 12,
-      "ratingsCount": 26,
+      "ratingsCount": 22,
       "rating": 5
     },
     {
-      "slug": "garmoniya-barnaul",
-      "firmId": "70000001052309429",
+      "slug": "novye-sosedi",
+      "firmId": "70000001093968013",
       "fetched": 12,
-      "ratingsCount": 18,
+      "ratingsCount": 23,
       "rating": 5
     },
     {
-      "slug": "belaya-vorona-barnaul",
-      "firmId": "70000001056734074",
+      "slug": "lesnoy-uyut",
+      "firmId": "70000001097633586",
       "fetched": 12,
-      "ratingsCount": 176,
+      "ratingsCount": 23,
+      "rating": 5
+    },
+    {
+      "slug": "kedrdom",
+      "firmId": "70000001109777288",
+      "fetched": 12,
+      "ratingsCount": 25,
+      "rating": 5
+    },
+    {
+      "slug": "dzhem-cherri",
+      "firmId": "70000001113261122",
+      "fetched": 12,
+      "ratingsCount": 78,
       "rating": 4.9
     },
     {
-      "slug": "yurty-shalo-krasnoyarsk-2",
-      "firmId": "70000001082623274",
+      "slug": "katunskaya-usadba",
+      "firmId": "70000001023736001",
       "fetched": 12,
-      "ratingsCount": 26,
-      "rating": 5
-    },
-    {
-      "slug": "dro-dom-krasnoyarsk",
-      "firmId": "70000001082865049",
-      "fetched": 12,
-      "ratingsCount": 20,
-      "rating": 5
-    },
-    {
-      "slug": "zapasnoy-aerodrom-ekb",
-      "firmId": "70000001113256496",
-      "fetched": 9,
-      "ratingsCount": 9,
-      "rating": 4.4
-    },
-    {
-      "slug": "hvoya-glemping-krasnoyarsk",
-      "firmId": "70000001104972038",
-      "fetched": 12,
-      "ratingsCount": 18,
-      "rating": 5
-    },
-    {
-      "slug": "semeynyy-ochag-krasnoyarsk",
-      "firmId": "70000001104993613",
-      "fetched": 12,
-      "ratingsCount": 52,
+      "ratingsCount": 69,
       "rating": 4.9
     },
     {
-      "slug": "lipa-dom-otdyha-perm",
-      "firmId": "70000001081040629",
+      "slug": "lazurnaya-usadba",
+      "firmId": "70000001032769437",
       "fetched": 12,
-      "ratingsCount": 112,
+      "ratingsCount": 15,
+      "rating": 5
+    },
+    {
+      "slug": "buharest-usadba",
+      "firmId": "70000001053172155",
+      "fetched": 12,
+      "ratingsCount": 48,
+      "rating": 5
+    },
+    {
+      "slug": "svezhiy-vozduh",
+      "firmId": "70000001086895705",
+      "fetched": 12,
+      "ratingsCount": 18,
       "rating": 5
     }
   ]

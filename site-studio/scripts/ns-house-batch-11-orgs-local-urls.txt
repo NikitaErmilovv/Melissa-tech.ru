@@ -1,0 +1,12 @@
+# NS House batch (11 orgs) — локальный просмотр, порты 8440–8450
+http://127.0.0.1:8440/  shale-1-rubtsovsk      Шале №1
+http://127.0.0.1:8441/  pod-nebom-usadba       Под небом, усадьба
+http://127.0.0.1:8442/  gostevoy-dom-berdsk    Гостевой дом с баней, Бердск
+http://127.0.0.1:8443/  novye-sosedi           Новые соседи
+http://127.0.0.1:8444/  lesnoy-uyut            Лесной уют
+http://127.0.0.1:8445/  kedrdom                КедрДом
+http://127.0.0.1:8446/  dzhem-cherri           Джем Черри
+http://127.0.0.1:8447/  katunskaya-usadba      Катунская, усадьба
+http://127.0.0.1:8448/  lazurnaya-usadba       Лазурная, усадьба
+http://127.0.0.1:8449/  buharest-usadba        Бухарест, усадьба
+http://127.0.0.1:8450/  svezhiy-vozduh         Свежий воздух
