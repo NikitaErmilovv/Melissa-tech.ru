@@ -1,0 +1,3 @@
+site=osobaya-atmosfera
+prod=https://melissa-tech.ru/osobaya-atmosfera/
+deploy-trigger=osobaya-atmosfera-photos-20261219T181925Z

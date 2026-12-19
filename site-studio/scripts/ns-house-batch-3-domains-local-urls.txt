@@ -1,0 +1,7 @@
+# NS House batch (3 domains) — локальный просмотр, порты 8451–8453
+http://127.0.0.1:8451/  gory-ryadom-usadba   Горы рядом, усадьба
+http://127.0.0.1:8452/  v-lesu-na-mysu       В лесу на мысу
+http://127.0.0.1:8453/  osobaya-atmosfera    Особая АтмоSfera
+
+# Запуск (из site-studio):
+#   $env:PREVIEW_BASE=8451; node scripts/start-previews-fixed.mjs gory-ryadom-usadba v-lesu-na-mysu osobaya-atmosfera

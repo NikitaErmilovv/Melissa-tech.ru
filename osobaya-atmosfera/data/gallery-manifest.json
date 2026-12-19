@@ -1,0 +1,19 @@
+{
+  "hero": "photoHouse/hero-cover.jpg?v=osobaya-atmosfera-photos-20261220",
+  "Дом": [
+    "photoHouse/Дом/01.jpg",
+    "photoHouse/Дом/02.jpg"
+  ],
+  "Комнаты внутри дома": [
+    "photoHouse/Комнаты внутри дома/01.jpg",
+    "photoHouse/Комнаты внутри дома/02.jpg",
+    "photoHouse/Комнаты внутри дома/03.jpg",
+    "photoHouse/Комнаты внутри дома/04.jpg",
+    "photoHouse/Комнаты внутри дома/05.jpg"
+  ],
+  "Территория и мангальная зона": [
+    "photoHouse/Территория и мангальная зона/01.jpg",
+    "photoHouse/Территория и мангальная зона/02.jpg",
+    "photoHouse/Территория и мангальная зона/03.jpg"
+  ]
+}

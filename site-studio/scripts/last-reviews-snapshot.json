@@ -1,81 +1,25 @@
 {
-  "at": "2026-12-17",
+  "at": "2026-12-19",
   "sites": [
     {
-      "slug": "shale-1-rubtsovsk",
-      "firmId": "70000001082649404",
-      "fetched": 12,
-      "ratingsCount": 15,
-      "rating": 5
-    },
-    {
-      "slug": "pod-nebom-usadba",
-      "firmId": "70000001089832706",
-      "fetched": 12,
-      "ratingsCount": 13,
-      "rating": 5
-    },
-    {
-      "slug": "gostevoy-dom-berdsk",
-      "firmId": "70000001093346395",
-      "fetched": 12,
-      "ratingsCount": 22,
-      "rating": 5
-    },
-    {
-      "slug": "novye-sosedi",
-      "firmId": "70000001093968013",
+      "slug": "gory-ryadom-usadba",
+      "firmId": "70000001089294914",
       "fetched": 12,
       "ratingsCount": 23,
       "rating": 5
     },
     {
-      "slug": "lesnoy-uyut",
-      "firmId": "70000001097633586",
+      "slug": "v-lesu-na-mysu",
+      "firmId": "70000001089261742",
       "fetched": 12,
-      "ratingsCount": 23,
+      "ratingsCount": 45,
       "rating": 5
     },
     {
-      "slug": "kedrdom",
-      "firmId": "70000001109777288",
+      "slug": "osobaya-atmosfera",
+      "firmId": "70000001098165278",
       "fetched": 12,
-      "ratingsCount": 25,
-      "rating": 5
-    },
-    {
-      "slug": "dzhem-cherri",
-      "firmId": "70000001113261122",
-      "fetched": 12,
-      "ratingsCount": 78,
-      "rating": 4.9
-    },
-    {
-      "slug": "katunskaya-usadba",
-      "firmId": "70000001023736001",
-      "fetched": 12,
-      "ratingsCount": 69,
-      "rating": 4.9
-    },
-    {
-      "slug": "lazurnaya-usadba",
-      "firmId": "70000001032769437",
-      "fetched": 12,
-      "ratingsCount": 15,
-      "rating": 5
-    },
-    {
-      "slug": "buharest-usadba",
-      "firmId": "70000001053172155",
-      "fetched": 12,
-      "ratingsCount": 48,
-      "rating": 5
-    },
-    {
-      "slug": "svezhiy-vozduh",
-      "firmId": "70000001086895705",
-      "fetched": 12,
-      "ratingsCount": 18,
+      "ratingsCount": 47,
       "rating": 5
     }
   ]

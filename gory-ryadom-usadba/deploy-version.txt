@@ -1,0 +1,3 @@
+site=gory-ryadom-usadba
+prod=https://melissa-tech.ru/gory-ryadom-usadba/
+deploy-trigger=gory-ryadom-usadba-photos-20261219T175820Z
