@@ -569,7 +569,43 @@ nav{height:82px;display:flex;align-items:center;justify-content:space-between;pa
 .pricelist-table th{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600;background:rgba(var(--accent-rgb),.08)}
 .pricelist-table tbody tr:last-child td{border-bottom:0}
 .pricelist-table--matrix td:not(:first-child){text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.pricelist-table--matrix tbody td:not(:first-child){transform:translateX(-12mm)}
+.pricelist-table--matrix .pricelist-th-service,.pricelist-table--matrix .pricelist-service-name{text-align:left;min-width:min(100%,280px);max-width:360px}
+.pricelist-table--matrix thead th{position:sticky;top:0;z-index:2}
+.pricelist-table--matrix .pricelist-service-name{position:sticky;left:0;z-index:1;background:#0c0c0c;box-shadow:1px 0 0 rgba(255,255,255,.08)}
+.pricelist-duration{display:block;font-size:11px;color:rgba(255,255,255,.72);margin-bottom:2px}
+.pricelist-amount{display:block;font-weight:600}
+.pricelist-row--red td{background:rgba(183,28,28,.22)}
+.pricelist-row--green td{background:rgba(46,125,50,.22)}
+.pricelist-row--pink td{background:rgba(194,24,91,.2)}
+.pricelist-row--purple td{background:rgba(106,27,154,.22)}
+.pricelist-row--blue td{background:rgba(21,101,192,.2)}
+.pricelist-row--orange td{background:rgba(230,81,0,.2)}
+.pricelist-row--cyan td{background:rgba(0,131,143,.2)}
+.pricelist-row--indigo td{background:rgba(40,53,147,.22)}
+.pricelist-row--grey td{background:rgba(84,110,122,.22)}
+.pricelist-cards{display:none;gap:14px;margin-top:24px}
+.pricelist-card{border:1px solid rgba(255,255,255,.1);border-radius:6px;padding:18px 18px 14px;background:rgba(255,255,255,.02)}
+.pricelist-card-title{margin:0 0 12px;font-size:15px;line-height:1.45;font-weight:600}
+.pricelist-card-line{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid rgba(255,255,255,.06);font-size:13px;line-height:1.4}
+.pricelist-card-line:first-of-type{border-top:0}
+.pricelist-card-class{color:#9a9a94;flex:1 1 auto}
+.pricelist-card-price{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pricelist-card.pricelist-row--red{border-color:rgba(229,57,53,.35)}
+.pricelist-card.pricelist-row--green{border-color:rgba(76,175,80,.35)}
+.pricelist-card.pricelist-row--pink{border-color:rgba(236,64,122,.35)}
+.pricelist-card.pricelist-row--purple{border-color:rgba(171,71,188,.35)}
+.pricelist-card.pricelist-row--blue{border-color:rgba(66,165,245,.35)}
+.pricelist-card.pricelist-row--orange{border-color:rgba(255,152,0,.35)}
+.pricelist-card.pricelist-row--cyan{border-color:rgba(38,198,218,.35)}
+.pricelist-card.pricelist-row--indigo{border-color:rgba(92,107,192,.35)}
+.pricelist-card.pricelist-row--grey{border-color:rgba(120,144,156,.35)}
+.ds7-pricelist-head{display:flex;align-items:center;justify-content:space-between;gap:32px 40px;margin-bottom:8px;flex-wrap:wrap}
+.ds7-pricelist-logo{width:min(100%,280px);height:auto;display:block;border-radius:8px;border:1px solid rgba(255,255,255,.08);background:#000}
+.ds7-pricelist-title{font-size:clamp(26px,4vw,40px);line-height:1.05;margin:8px 0 12px;letter-spacing:-.03em}
+.ds7-pricelist-intro{max-width:520px;margin:0}
+.pricelist-lead{max-width:820px;color:#9a9a94;font-size:14px;line-height:1.6;margin:0 0 18px}
+.pricelist-error{color:#e57373}
+.pricelist-contract{text-align:center!important;font-weight:600;letter-spacing:.04em}
 .pricelist-table tbody tr[id]{scroll-margin-top:100px}
 .pricelist-notes{margin:20px 0 0;padding-left:1.2em;color:#9a9a94;font-size:13px;line-height:1.6}
 .pricelist-notes li{margin-bottom:6px}
@@ -603,6 +639,12 @@ nav{height:82px;display:flex;align-items:center;justify-content:space-between;pa
   .pricelist-class-sil-grid{grid-template-columns:repeat(2,1fr)}
   .ds7-promo-card{padding:24px 22px}
 }
+@media(max-width:900px){
+  .pricelist-table-wrap{display:none}
+  .pricelist-cards{display:grid;grid-template-columns:1fr}
+}
 @media(max-width:640px){
   .pricelist-table th,.pricelist-table td{padding:8px 10px;font-size:12px}
+  .ds7-pricelist-head{flex-direction:column-reverse;align-items:flex-start}
+  .ds7-pricelist-logo{width:min(100%,240px)}
 }
